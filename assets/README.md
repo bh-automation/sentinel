@@ -1,6 +1,6 @@
 # Diagramme
 
-Die vier SVG-Dateien sind eigens erzeugte technische Illustrationen. Sie enthalten keine Originalfotos, Screenshots, eingebetteten Dateien, Tracking-Elemente oder Messdaten. Farben: Anthrazit, Weiß, Petrol; Orange kennzeichnet offene Nachweispunkte. Status steht zusätzlich im Text.
+Die fünf SVG-Dateien sind eigens erzeugte technische Illustrationen. Sie enthalten keine Originalfotos, Screenshots, eingebetteten Dateien, Tracking-Elemente oder Messdaten. Farben: Anthrazit, Weiß, Petrol; Orange kennzeichnet offene Nachweispunkte. Status steht zusätzlich im Text.
 
 | Darstellung | Zugängliche Grafik | Editierbare Mermaid-Quelle | Textfassung |
 | --- | --- | --- | --- |
@@ -8,6 +8,7 @@ Die vier SVG-Dateien sind eigens erzeugte technische Illustrationen. Sie enthalt
 | Historie | [SVG](timeline.svg) | [Mermaid](timeline.mmd) | [Historie](../docs/TIMELINE.md) |
 | Testfluss | [SVG](test-flow.svg) | [Mermaid](test-flow.mmd) | [Testmethode](../docs/TEST_METHOD.md) |
 | Qualität | [SVG](quality-matrix.svg) | [Mermaid](quality-matrix.mmd) | [Nachweismatrix](../docs/EVIDENCE_REGISTER.md) |
+| QM-Prozess | [SVG](quality-system.svg) | [Mermaid](quality-system.mmd) | [Qualitätssystem](../docs/QUALITY_SYSTEM.md) |
 
 Reproduktion mit Node.js ab Version 20, ohne externe Pakete:
 

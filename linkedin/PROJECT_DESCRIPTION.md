@@ -6,9 +6,9 @@
 
 **Beschreibung:**
 
-Persönliches Engineering-Projekt rund um GrapheneOS, Mullvad und Proton. Die Portfolio-Fassung verbindet ein konzeptionelles Architekturmodell mit Nachweisregister, Prüfmethodik, Chronologie und dokumentierten Grenzen. Im Mittelpunkt stehen nachvollziehbare Anforderungen, kritische Quellenbewertung und technische Kommunikation.
+Persönliches Engineering-Projekt rund um GrapheneOS, Mullvad und Proton. Ein dokumentiertes QM-System v1.1 verbindet Anforderungen, Arbeitsanweisungen, Sicht-/Funktionsprüfung, Fotodokumentation, A/B/C-Fehlerklassen, Retest, Revision und Übergabe. Die Portfolio-Fassung stellt diese Arbeitsprobe zusammen mit Architekturmodell, Nachweisregister, Chronologie und dokumentierten Grenzen dar.
 
-Die vollständige Durchführung und der Erfolg der SENTINEL-Prüfprotokolle sind durch den Projektverantwortlichen bestätigt. Der Abgleich der ausgefüllten Originalprotokolle für diese Darstellung ist noch offen. Die Fallstudie ist eine Arbeitsprobe für Gespräche mit potenziellen Geschäftskunden und Headhuntern; sie enthält keine Zusage einer Produkt- oder Servicefreigabe.
+Die QM-Struktur ist als Quelleninhalt geprüft; eine ausgefüllte Anwendung der Vorlagen wird damit nicht behauptet. Die vollständige Durchführung und der Erfolg der SENTINEL-Prüfprotokolle sind durch den Projektverantwortlichen bestätigt. Der Einzelabgleich ausgefüllter technischer Geräte-Laufprotokolle ist noch offen. Die Fallstudie dient Gesprächen mit potenziellen Geschäftskunden und Headhuntern; sie enthält keine Zusage einer Produkt- oder Servicefreigabe.
 
 **Thematische Schwerpunkte:** Industrial Engineering, Systemdokumentation, Qualitätsmanagement, Prüfplanung, IT-Sicherheit.
 

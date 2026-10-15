@@ -1,6 +1,6 @@
 # Automatisierte Prüfungen und Werkzeuggrenzen
 
-Prüfdatum: 2026-10-15. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit.
+Prüfdatum: 2026-10-15, Kandidat RC2. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit. Die elf Dateichecks wurden nach der Quellenaufnahme erneut ausgeführt; unveränderte technische Prüflogik und Negativkontrollen stammen aus RC1.
 
 ## Reproduktion
 
@@ -37,11 +37,11 @@ Zusätzliche Negativkontrollen wurden in einer getrennten privaten Kopie durchge
 
 ## Darstellung und Metadaten
 
-Vier eigene SVG-Dateien wurden als XML geprüft und mit einem lokal installierten SVG-Renderer in 390 und 1280 Pixel Breite rasterisiert. Die PNG-Vorschauen bleiben außerhalb dieses Repositorys. Alle vier mobilen Grafiken wurden visuell geprüft: keine abgeschnittenen Zeilen oder Überlagerungen. Die Textdokumente bieten dieselben Inhalte ohne Skalierungszwang. Die Sichtprüfung ist keine vollständige Barrierefreiheitsprüfung.
+Fünf eigene SVG-Dateien wurden als XML geprüft und mit einem lokal installierten SVG-Renderer in 390 und 1280 Pixel Breite rasterisiert. Die PNG-Vorschauen bleiben außerhalb dieses Repositorys. In RC2 wurden die neue QM-Grafik sowie die geänderte Timeline und Qualitätsmatrix erneut gesichtet; unveränderte Architektur-/Testflussgrafiken behalten den RC1-Sichtbefund. Keine abgeschnittenen Zeilen oder Überlagerungen in den betrachteten Ansichten. Die Textdokumente bieten dieselben Inhalte ohne Skalierungszwang. Die Sichtprüfung ist keine vollständige Barrierefreiheitsprüfung.
 
 Die PNGs sind Rastervorschauen der SVGs, keine Browser- oder GitHub-Screenshots. Für eine tatsächliche GitHub- und Browseransicht stand kein steuerbarer Browser zur Verfügung; diese Prüfung bleibt **HOLD**. Der erste Downloadversuch des lokalen Renderers scheiterte an Sandbox-Zugriffsbeschränkungen; der genehmigte Wiederholungsversuch war erfolgreich. Der Renderer ist keine Abhängigkeit der öffentlichen Build-Skripte.
 
-Historische Originalbilder und PDF-Dateien werden nicht veröffentlicht. Ihre vollständige Inhalts-/Metadatenprüfung ist damit nicht als erledigt dargestellt. Die öffentlichen SVGs enthalten keine EXIF-, Autoren- oder externen Bildressourcen.
+Historische Originalbilder und PDF-Dateien werden nicht veröffentlicht. In RC2 wurden drei ausgewählte PDFs mit insgesamt 18 Seiten privat geparst, gerendert und inhaltlich geprüft. Das ist keine vollständige Inhalts-/Metadatenfreigabe aller Originaldateien und kein PDF/X-Preflight. Die öffentlichen SVGs enthalten keine EXIF-, Autoren- oder externen Bildressourcen.
 
 ## Nicht ausgeführte Spezialprüfungen
 

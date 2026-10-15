@@ -1,0 +1,16 @@
+flowchart TB
+  A[Anforderung und Prüfanweisung] --> B[Sicht- und Funktionsprüfung]
+  B --> C[Konfiguration und Fotobelege]
+  C --> D{Fehlerklasse}
+  D -->|A| H[Freigabe sperren]
+  H --> E[Nacharbeit und erneute Prüfung]
+  D -->|B| E
+  E --> B
+  D -->|C| I[Befund dokumentieren]
+  I --> J{Alle Abnahmekriterien erfüllt?}
+  D -->|Keine Abweichung| J
+  J -->|Nein| H
+  J -->|Ja| F[Freigabe und Übergabe]
+  K[Pflichtpunkte und Attestation erfolgreich; keine offenen A/B; Unterschriften] -.-> J
+  F --> G[Revision und Änderungsnachweis]
+  N[Dokumentierter Vorlagenprozess: Ausführung OPEN] -.-> A

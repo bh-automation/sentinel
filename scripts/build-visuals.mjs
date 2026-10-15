@@ -28,9 +28,9 @@ panel('architecture','Schutz durch getrennte Ebenen','Referenzmodell · tatsäch
   ['04 / BETRIEB · Projektverantwortlicher','Wiederherstellung, Updates und Wiederholungstests','Bedienfehler und kompromittierte Endpunkte bleiben.']
 ], 'Logische Ebenen · kein vermessener Datenfluss');
 panel('timeline','Projekthistorie mit Herkunft','Datierungen getrennt von praktischen Testergebnissen',[
-  ['01 / 2026-08 · DOKUMENTSTAND','Historisches Handbuch nennt diesen Inhaltsstand.','Kein Nachweis eines abgeschlossenen Testlaufs.'],
-  ['02 / OWNER_CONFIRMED · OHNE LAUFDATUM','Prüfprotokolle laut Projektverantwortlichem erfolgreich.','Ausgefüllte Originalprotokolle fehlen im Abgleich.','#a25a16'],
-  ['03 / 2026-10-15 · PORTFOLIO','Lokale Quellenprüfung und Aufbereitung.','Keine rückdatierte Entwicklungs- oder Commit-Historie.'],
+  ['01 / 2026-08 · DOKUMENTSTAND','Handbuch, QM-Vorlagen und Änderungsdokumente.','Dokumenthistorie ist kein datierter Geräte-Testlauf.'],
+  ['02 / OWNER_CONFIRMED · OHNE LAUFDATUM','Prüfprotokolle laut Projektverantwortlichem erfolgreich.','Ausgefüllte Geräteprotokolle fehlen im Abgleich.','#a25a16'],
+  ['03 / 2026-10-15 · PORTFOLIO + NACHTRAG','Erstbestand und ergänzendes Gesamtarchiv geprüft.','RC1 bleibt erhalten; RC2 ergänzt den QM-Prozess.'],
   ['04 / PLANNED · NÄCHSTER SCHRITT','Originale abgleichen, Konfiguration dokumentieren.','Danach erneute fachliche Prüfung und Freigabe.']
 ], 'Zeitachse ohne erfundene Implementierungsdaten');
 panel('test-flow','Vom Prüffall zum Nachweis','Reproduzierbarer Sollprozess · kein Laufprotokoll',[
@@ -42,14 +42,21 @@ panel('test-flow','Vom Prüffall zum Nachweis','Reproduzierbarer Sollprozess · 
 panel('quality-matrix','Qualität ist nachvollziehbar','Statusübersicht · keine Sicherheitsnoten',[
   ['VERIFIED / QUELLENPRÜFUNG','Ein Primärbeleg wurde für eine konkrete Aussage geprüft.','Das bestätigt nicht automatisch den Gerätezustand.'],
   ['OWNER_CONFIRMED / PRAXIS','Erfolg der Prüfprotokolle vom Verantwortlichen bestätigt.','Kein unabhängiges Audit.','#a25a16'],
-  ['PARTIAL + OPEN / BELEGLÜCKEN','Handbuch vorhanden; ausgefüllte Laufprotokolle fehlen.','Konfiguration und praktische Reproduktion offen.','#a25a16'],
+  ['PARTIAL + OPEN / BELEGLÜCKEN','QM-Vorlagen vorhanden; Geräte-Laufprotokolle fehlen.','Grafik-Prüfprotokoll belegt keine Gerätesicherheit.','#a25a16'],
   ['PLANNED / NÄCHSTE PRÜFUNG','Originalabgleich und gezielte Wiederholungstests.','Veröffentlichung bleibt bis zur Freigabe gesperrt.']
 ], 'Evidenzstatus ist kein Sicherheits- oder Produktreifegrad');
+panel('quality-system','Qualität als dokumentierter Prozess','QM-Quellen geprüft · praktische Ausführung offen',[
+  ['01 / ANFORDERUNG + PRÜFANWEISUNG','Prüfgegenstand und Abnahmekriterien festlegen.','Sichtprüfung und Funktionsprüfung getrennt führen.'],
+  ['02 / NACHWEISE ZUORDNEN','Konfiguration und acht vorgesehene Pflichtbilder.','Die Vorgabe belegt noch keine vorhandenen Testfotos.'],
+  ['03 / FEHLERKLASSE + REAKTION','A: Freigabe sperren. B: Nacharbeit und Retest.','C: dokumentieren; alle Abnahmekriterien prüfen.'],
+  ['04 / ÜBERGABE + ÄNDERUNG','Prüfakte, Freigabe und Revisionsstand zusammenführen.','Gesichtete Vorlagen sind nicht ausgefüllte Abnahmen.','#a25a16']
+], 'PUB-10 · Prozessnachweis ist kein Geräteprüfergebnis');
 const diagrams = {
  'architecture': 'flowchart TB\n  A[Gerät: GrapheneOS] --> B[Netz: Mullvad VPN]\n  B --> C[Internet / TLS-Verbindungen]\n  C --> D[Dienst: Proton]\n  E[Betrieb: Updates und Wiederherstellung] -.-> A\n  E -.-> D\n  N[Referenzmodell: tatsächliche Konfiguration OPEN] -.-> A\n',
  'test-flow': 'flowchart TB\n  A[Voraussetzungen und Soll dokumentieren] --> B[Normal- und Ausfallfall prüfen]\n  B --> C[Ist und privaten Originalbeleg sichern]\n  C --> D{Abweichung oder Beleglücke?}\n  D -->|Ja| E[Korrektur oder OPEN / HOLD]\n  E --> B\n  D -->|Nein| F[Quelle prüfen und Status zuweisen]\n  F --> G[Separates menschliches Veröffentlichungsgate]\n',
- 'timeline': 'flowchart TB\n  A[2026-08: Inhaltsstand Handbuch] --> B[Praktischer Erfolg: OWNER_CONFIRMED / Laufdatum offen]\n  B --> C[2026-10-15: lokale Portfolio-Aufbereitung]\n  C --> D[PLANNED: Originalabgleich und Freigabeprüfung]\n',
+ 'timeline': 'flowchart TB\n  A[2026-08: Handbuch und QM-Dokumenthistorie] --> B[Praktischer Erfolg: OWNER_CONFIRMED / Laufdatum offen]\n  B --> C[2026-10-15: RC1 und ergänzendes Archiv für RC2]\n  C --> D[PLANNED: Originalabgleich und Freigabeprüfung]\n',
+ 'quality-system': 'flowchart TB\n  A[Anforderung und Prüfanweisung] --> B[Sicht- und Funktionsprüfung]\n  B --> C[Konfiguration und Fotobelege]\n  C --> D{Fehlerklasse}\n  D -->|A| H[Freigabe sperren]\n  H --> E[Nacharbeit und erneute Prüfung]\n  D -->|B| E\n  E --> B\n  D -->|C| I[Befund dokumentieren]\n  I --> J{Alle Abnahmekriterien erfüllt?}\n  D -->|Keine Abweichung| J\n  J -->|Nein| H\n  J -->|Ja| F[Freigabe und Übergabe]\n  K[Pflichtpunkte und Attestation erfolgreich; keine offenen A/B; Unterschriften] -.-> J\n  F --> G[Revision und Änderungsnachweis]\n  N[Dokumentierter Vorlagenprozess: Ausführung OPEN] -.-> A\n',
  'quality-matrix': 'flowchart TB\n  A[Behauptung] --> B{Nachweislage}\n  B --> V[VERIFIED: konkreter Primärbeleg geprüft]\n  B --> O[OWNER_CONFIRMED: Eigenbestätigung]\n  B --> P[PARTIAL: Teilnachweis]\n  B --> N[OPEN: nicht belegbar]\n  B --> L[PLANNED: geplant]\n'
 };
 for(const [name,body] of Object.entries(diagrams)) fs.writeFileSync(path.join(out,name+'.mmd'),body);
-console.log('Built 4 SVG assets and 4 Mermaid sources; SVGs are rendered independently from Mermaid.');
+console.log('Built 5 SVG assets and 5 Mermaid sources; SVGs are rendered independently from Mermaid.');

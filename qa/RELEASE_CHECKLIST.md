@@ -1,6 +1,6 @@
 # Release-Checkliste
 
-Stand: 2026-10-15. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
+Stand: 2026-10-15, RC2. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
 
 ## Nachweise und Datenschutz
 
@@ -8,6 +8,7 @@ Stand: 2026-10-15. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentli
 - [x] Private Originale außerhalb dieses Repositorys belassen.
 - [x] Fremde Projektdateien und Arbeitgeberinterna nicht übernommen.
 - [x] Eigene SVG-Diagramme ohne Originalbilder und eingebettete Ressourcen erzeugt.
+- [x] Ergänzendes Gesamtarchiv inventarisiert; QM-Vorlagen, Grafikprotokoll und ausgewählte PDFs getrennt bewertet.
 - [ ] Ausgefüllte Originalprüfprotokolle vollständig abgeglichen.
 - [ ] Aktuelle Versionen und tatsächliche Konfiguration mit Originalbelegen zugeordnet.
 - [ ] Frühere Masterauftrag-/Loop-Unterlagen und Starterpaket abgeglichen.

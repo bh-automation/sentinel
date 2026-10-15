@@ -11,7 +11,7 @@ const content = new Map(files.filter(f=>!fs.lstatSync(f).isSymbolicLink()).map(f
 const results=[];
 const add=(id,ok,detail)=>results.push({id,result:ok?'PASS':'FAIL',detail});
 const docs=[...content].filter(([f])=>f.endsWith('.md'));
-const required=['README.md','SECURITY.md','DISCLAIMER.md','docs/CASE_STUDY.md','docs/ARCHITECTURE.md','docs/THREAT_MODEL.md','docs/DECISIONS.md','docs/LIMITATIONS.md','docs/TEST_METHOD.md','docs/TIMELINE.md','docs/PROJECT_HISTORY.md','docs/ROADMAP.md','docs/EVIDENCE_REGISTER.md','qa/REDTEAM_REPORT.md','qa/RELEASE_CHECKLIST.md','linkedin/POST_DRAFT.md','linkedin/PROJECT_DESCRIPTION.md'];
+const required=['README.md','SECURITY.md','DISCLAIMER.md','docs/CASE_STUDY.md','docs/ARCHITECTURE.md','docs/THREAT_MODEL.md','docs/DECISIONS.md','docs/LIMITATIONS.md','docs/TEST_METHOD.md','docs/TIMELINE.md','docs/PROJECT_HISTORY.md','docs/ROADMAP.md','docs/QUALITY_SYSTEM.md','docs/EVIDENCE_REGISTER.md','qa/REDTEAM_REPORT.md','qa/RELEASE_CHECKLIST.md','linkedin/POST_DRAFT.md','linkedin/PROJECT_DESCRIPTION.md'];
 add('structure',required.every(f=>fs.existsSync(path.join(root,f))),{missing:required.filter(f=>!fs.existsSync(path.join(root,f)))});
 add('allowlist',files.every(f=>!fs.lstatSync(f).isSymbolicLink() && (/\.(md|mmd|svg|mjs|json)$/.test(f)||['.gitignore','.gitattributes'].includes(rel(f)))),{files:files.length});
 const leaks=[];
