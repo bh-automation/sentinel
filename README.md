@@ -4,11 +4,11 @@
 
 SENTINEL verbindet GrapheneOS, Mullvad und Proton mit Industrial Engineering: Aus technischen Anforderungen werden Arbeitsanweisungen, Prüfentscheidungen und ein dokumentierter Umgang mit Abweichungen. Das Projekt zeigt Wissen über Systemgrenzen, Berechtigungen und Qualitätsplanung — und macht dieses Wissen an konkreten Arbeitsproben besprechbar.
 
-**Erfahrung und Nachweise:** SENTINEL ist nach Bestätigung des Projektverantwortlichen vollständig getestet und konfiguriert sowie erfolgreich in Betrieb genommen (**OWNER_CONFIRMED**, PUB-01). Die folgenden Arbeitsproben wurden von Codex für dieses Portfolio aus den Projektquellen ausgearbeitet; ihre zusätzliche Ausführung ist **PLANNED** (PUB-14). Der Abgleich einzelner ursprünglicher Geräteläufe bleibt offen. [Nachweise](docs/EVIDENCE_REGISTER.md) · [Herkunft](docs/AUTHORSHIP.md) · [Grenzen](docs/LIMITATIONS.md)
+**Erfahrung und Nachweise:** SENTINEL ist nach Bestätigung des Projektverantwortlichen vollständig abgeschlossen, konfiguriert, getestet und funktional sowie erfolgreich in Betrieb genommen (**OWNER_CONFIRMED**, PUB-01). Die folgenden Arbeitsproben wurden von Codex für dieses Portfolio aus den Projektquellen ausgearbeitet; ihre zusätzliche Ausführung ist **PLANNED** (PUB-14). Der Abgleich einzelner ursprünglicher Geräteläufe bleibt offen. [Nachweise](docs/EVIDENCE_REGISTER.md) · [Herkunft](docs/AUTHORSHIP.md) · [Grenzen](docs/LIMITATIONS.md)
 
 [Projektprofil auf GitHub](https://github.com/bh-automation) · Lokaler Entwurf vom 15.10.2026; Veröffentlichung: **HOLD**.
 
-![Konzeptionelle SENTINEL-Architektur](assets/architecture.svg)
+![SENTINEL: Produktabschluss und Funktion durch Projektverantwortlichen bestätigt; technische Ebenen](assets/architecture.svg)
 
 ## Drei Arbeitsproben für das Fachgespräch
 

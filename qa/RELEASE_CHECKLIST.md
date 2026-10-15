@@ -1,6 +1,6 @@
 # Release-Checkliste
 
-Stand: 2026-10-15, RC4. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
+Stand: 2026-10-15, RC5. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
 
 ## Nachweise und Datenschutz
 

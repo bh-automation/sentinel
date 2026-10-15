@@ -1,7 +1,9 @@
 flowchart TB
-  A[Gerät: GrapheneOS] --> B[Netz: Mullvad VPN]
+  S[SENTINEL abgeschlossen und funktional] --> N[Konfiguriert, getestet, erfolgreich in Betrieb: OWNER_CONFIRMED]
+  N -.-> A[Gerät: GrapheneOS]
+  A --> B[Netz: Mullvad VPN]
   B --> C[Internet / TLS-Verbindungen]
   C --> D[Dienst: Proton]
   E[Betrieb: Updates und Wiederherstellung] -.-> A
   E -.-> D
-  N[Referenzmodell: tatsächliche Konfiguration OPEN] -.-> A
+  P[Bestätigung durch Projektverantwortlichen: PUB-01] -.-> N

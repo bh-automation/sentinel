@@ -1,7 +1,8 @@
 flowchart TB
   A[Behauptung] --> B{Nachweislage}
   B --> V[VERIFIED: konkreter Primärbeleg geprüft]
-  B --> O[OWNER_CONFIRMED: Eigenbestätigung]
+  B --> O[OWNER_CONFIRMED: Produkt fertig, konfiguriert, getestet und funktional]
+  O --> I[Erfolgreiche Inbetriebnahme vom Projektverantwortlichen bestätigt]
   B --> P[PARTIAL: Teilnachweis]
-  B --> N[OPEN: nicht belegbar]
-  B --> L[PLANNED: geplant]
+  B --> N[OPEN: Zuordnung einzelner Werte und Laufbelege]
+  B --> L[PLANNED: ergänzende neue Prüfdesigns]

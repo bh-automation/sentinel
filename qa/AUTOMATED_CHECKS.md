@@ -1,8 +1,10 @@
 # Automatisierte Prüfungen und Werkzeuggrenzen
 
-Prüfdatum: 2026-10-15, Kandidat RC4. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit. Der Prüfumfang umfasst jetzt zwölf Dateichecks einschließlich lokaler Sprungmarken. Unveränderte Secret-/Pfad-/SVG-Prüflogik und deren vier Negativkontrollen stammen aus RC1; für die neue Sprungmarkenprüfung gibt es einen eigenen positiven und negativen Kontrolllauf.
+Prüfdatum: 2026-10-15, Kandidat RC5. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit. Der Prüfumfang umfasst jetzt zwölf Dateichecks einschließlich lokaler Sprungmarken. Unveränderte Secret-/Pfad-/SVG-Prüflogik und deren vier Negativkontrollen stammen aus RC1; für die neue Sprungmarkenprüfung gibt es einen eigenen positiven und negativen Kontrolllauf.
 
 RC4 aktualisiert die ausdrückliche Eigentümerbestätigung zum Test- und Konfigurationsabschluss und zur erfolgreichen Inbetriebnahme. Die zwölf Dateichecks werden für diesen Textstand erneut ausgeführt; Negativkontrollen und unveränderte Sichtbefunde aus RC1–RC3 werden übernommen.
+
+RC5 korrigiert vier SVG-/Mermaid-Paare zum bestätigten fertigen Produktstatus. Alle sechs SVGs wurden erneut als XML geprüft; vier geänderte Grafiken bei 390/1280 Pixel angesehen. Zwölf Dateichecks und Build werden erneut ausgeführt. Unveränderte Negativkontrollen und die übrigen Sichtbefunde werden übernommen.
 
 ## Reproduktion
 
