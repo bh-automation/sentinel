@@ -1,41 +1,49 @@
-# Fallstudie: SENTINEL
+# Fallstudie: Anforderungen in prüfbare Entscheidungen übersetzen
 
-[Zur Übersicht](../README.md)
+[Zur Übersicht](../README.md) · [Arbeitsproben](WORK_SAMPLES.md) · [Kompetenzübersicht](COMPETENCIES.md)
 
-## Ausgangslage
+## Das technische Problem
 
-SENTINEL ist ein persönliches Engineering-Projekt rund um eine mobile Sicherheitsumgebung mit GrapheneOS, Mullvad und Proton. Die Quellen dokumentieren neben dem technischen Konzept ein QM-System v1.1: Anforderungen, Arbeitsanweisungen, Sicht- und Funktionsprüfung, Fotos, Konfiguration, Revision und Übergabe. [PUB-10](EVIDENCE_REGISTER.md)
+Eine mobile Sicherheitsumgebung umfasst mehrere Ebenen: das Gerät mit seinen Apps und Profilen, den Netzwerkweg und die Kommunikation mit anderen Konten oder Empfängern. Eine Aussage wie „VPN verbunden“ beantwortet deshalb nur einen Teil der Fragen. Welche Freigaben benötigt eine App? Was soll bei einer Unterbrechung geschehen? Welcher Befund verhindert eine Übergabe?
 
-Das Engineering-Problem besteht daher auch in der Nachvollziehbarkeit: Anforderungen, technische Rollen, Beobachtungen und Aussagen müssen zueinander passen. Das ist für ein technisches Auswahlgespräch ebenso relevant wie für ein erstes Gespräch mit potenziellen Geschäftskunden.
+SENTINEL verbindet diese technischen Fragen mit einem dokumentierten Qualitätssystem. Das Ergebnis ist ein Arbeitsansatz, der Anforderungen, Ausführungsvorgaben, Prüfung, Abweichungen und Übergabe zusammen betrachtet.
 
-## Lösungsweg
+**Einordnung:** Die ursprünglichen Prüfprotokolle wurden nach Bestätigung des Projektverantwortlichen vollständig erfolgreich durchgeführt (**OWNER_CONFIRMED**, PUB-01). Die hier dargestellten zusätzlichen Arbeitsproben und ihre Erläuterungen wurden von Codex aus den Quellen für das Portfolio ausgearbeitet; ihre Ausführung ist **PLANNED** (PUB-14). Einzelne historische Geräteläufe sind weiterhin abzugleichen. [Herkunft und Autorschaft](AUTHORSHIP.md) · [Nachweisregister](EVIDENCE_REGISTER.md) · [Grenzen](LIMITATIONS.md)
 
-1. **System abgrenzen:** Betriebssystem, Netzwerkverbindung und Kontodienste als unterschiedliche Ebenen betrachten. Ihre Grenzen und Wechselwirkungen werden im [Architekturmodell](ARCHITECTURE.md) sichtbar.
-2. **Arbeitsablauf strukturieren:** Das dokumentierte [Qualitätssystem](QUALITY_SYSTEM.md) führt von Anforderungen über Arbeitsanweisungen zu Sicht-, Funktions- und Fotoprüfung.
-3. **Abweichungen behandeln:** Die QM-Vorlagen sehen A/B/C-Fehlerklassen, Nacharbeit und Retest vor. Acht Pflichtfotos sollen den Nachweis ergänzen; ihre Anforderung belegt nicht ihr Vorliegen.
-4. **Übergabe begründen:** Die beschriebenen Abnahmekriterien verlangen erfüllte Pflichtpunkte, erfolgreiche Attestation, keine offenen A/B-Mängel und Unterschriften. Eine unabhängige Endkontrolle ist vorgesehen, ihre Durchführung hier nicht nachgewiesen.
-5. **Ergebnisse nachvollziehbar kommunizieren:** Das [Nachweisregister](EVIDENCE_REGISTER.md) trennt dokumentierte Prozesse, Eigenbestätigung und konkret geprüfte Belege.
+## Technischer Lösungsweg
 
-## Vorliegendes Ergebnis
+### 1. Die richtige Systemgrenze wählen
 
-Der frühere Bestand enthält ein Handbuch mit 37 Markdown-Dateien (**PARTIAL**, PUB-02). Das zusätzlich geprüfte Paket enthält 73 Dateien, darunter ein Handbuch mit 40 Markdown-Dateien und QM-Unterlagen mit 13 Markdown-Dateien sowie einer CSV-Datei (**VERIFIED** für das Inventar, PUB-09). Diese Bestände werden getrennt gezählt; die Zahlen sind keine Testanzahlen.
+GrapheneOS, Mullvad und Proton werden im [Architekturmodell](ARCHITECTURE.md) nach ihrer Aufgabe betrachtet. Geräteschutz, Netzwerkverbindung und Nachrichtenverschlüsselung haben unterschiedliche Grenzen und benötigen unterschiedliche Beobachtungen. Die Herstellerquellen werden im [Bedrohungsmodell](THREAT_MODEL.md) eingeordnet (PUB-04–PUB-06).
 
-Die QM-Struktur ist als Quelleninhalt **VERIFIED** (PUB-10). Sie ist eine konkrete Arbeitsprobe für Prozessbeschreibung, Prüfplanung und Abweichungsbehandlung. Die Vorlagen sind keine ausgefüllten technischen Geräte-Laufprotokolle. Arbeitsanweisungen und Änderungsnotizen erfordern zudem einen Abgleich widersprüchlicher Beschreibungen (**PARTIAL**, PUB-12).
+Diese Trennung führt zu präziseren Fragen: Eine VPN-Unterbrechung verlangt eine Prüfung des Netzwerkverhaltens im betroffenen Profil. Eine App-Freigabe verlangt eine Betrachtung des tatsächlichen Funktionsbedarfs. Der Verschlüsselungsweg einer E-Mail verlangt eine Betrachtung des Empfängertyps.
 
-Ein weiterer Teilprozess betrifft die grafische Druckvorbereitung: Ein Druck-/Vektorprotokoll enthält 19 `[OK]`-Markierungen (**PARTIAL**, PUB-11). Diese Quellenangaben wurden nicht unabhängig auf Druckdatenkonformität nachgeprüft und belegen keine mobilen Sicherheitstests. Der abschließende X4-Check ist laut Quelle bei der Druckerei vorgesehen.
+### 2. Anforderungen in Arbeits- und Prüfschritte übersetzen
 
-Der Projektverantwortliche bestätigt, dass die SENTINEL-Prüfprotokolle vollständig und erfolgreich durchgeführt wurden (**OWNER_CONFIRMED**, PUB-01). Ausgefüllte technische Geräte-Laufprotokolle fehlen weiterhin für den Einzelabgleich (**OPEN**, PUB-03). Deshalb werden hier keine einzelnen Geräte-, Netzwerk- oder Wiederherstellungstests als nachgewiesen erfolgreich dargestellt. Die genaue Konfiguration und der ursprüngliche Testzeitpunkt bleiben offen.
+Das dokumentierte QM-System v1.1 enthält Anforderungen, Arbeitsanweisungen, Sicht- und Funktionsprüfung, Fotodokumentation, Konfigurationsstand, Revision und Übergabe. Seine Struktur ist als Quelleninhalt geprüft (PUB-10).
 
-Die vorliegende Portfolio-Fassung ergänzt eine nachvollziehbare Dokumentationsstruktur, konzeptionelle Visualisierungen und einen Veröffentlichungsentscheid mit klaren Restpunkten. Diese redaktionellen Ergebnisse dürfen nicht als zusätzliche Laufzeitprüfung des Systems verstanden werden.
+Die [erste Arbeitsprobe](WORK_SAMPLES.md#arbeitsprobe-1-vpn-und-dns-pruefen) macht den Übergang von Anforderung zu Prüflogik konkret: Ausgangszustand festhalten, einen begrenzten Fehlerzustand betrachten, erwartetes Verhalten bestimmen und die geeignete Beobachtung auswählen. Ein sichtbarer Verbindungsstatus allein genügt dabei nicht als Nachweis des gesamten Verkehrswegs.
 
-## Persönliche technische Entwicklung
+Die [zweite Arbeitsprobe](WORK_SAMPLES.md#arbeitsprobe-2-profile-und-berechtigungen) verbindet Funktionsbedarf und Berechtigung. Sie zeigt, wie sich eine notwendige Freigabe begründen und eine spätere Änderung auf die betroffenen Prüfungen zurückführen lässt.
 
-Die Unterlagen zeigen die inhaltliche Erweiterung des technischen Themas um Qualitätsarbeit: Ein System wird beschrieben, Anforderungen werden in prüfbare Arbeitsschritte übersetzt und Fehlerbehandlung, Revision und Übergabe werden mitgedacht. Diese Verbindung von Systemverständnis und strukturiertem Vorgehen macht das Projekt als Arbeitsprobe interessant.
+### 3. Abweichungen bis zur Entscheidung verfolgen
 
-Die Quellen erlauben jedoch keine verlässliche Datierung einzelner Lernschritte, Arbeitsstunden oder einer gemessenen Kompetenzsteigerung. Eine persönliche Rückschau kann konkrete Entscheidungen und Lernmomente ergänzen, sobald sie vom Projektverantwortlichen beschrieben und mit dem Projektverlauf abgeglichen sind.
+Die QM-Unterlagen unterscheiden A/B/C-Fehlerklassen. A blockiert die Freigabe, B erfordert Nacharbeit und erneute Prüfung, C wird dokumentiert. Eine Freigabe verlangt erfüllte Pflichtpunkte, erfolgreiche Attestation, keine offenen A/B-Mängel und Unterschriften. Diese Regeln sind dokumentierte Verfahrensanforderungen (PUB-10).
 
-## Einordnung für potenzielle Zusammenarbeit
+Die [dritte Arbeitsprobe](WORK_SAMPLES.md#arbeitsprobe-3-abweichung-und-wiederfreigabe) übersetzt sie in eine Entscheidungslogik: Ein Befund wird nicht allein dadurch geschlossen, dass eine Korrektur beschrieben wurde. Die betroffene Anforderung und der relevante Systemstand bestimmen, welcher Retest und welcher Nachweis für die Entscheidung nötig sind.
 
-Als Arbeitsprobe eröffnet SENTINEL ein Gespräch über Systemdokumentation, Qualitätssicherung und technische Kommunikation. Aus der Fallstudie lässt sich derzeit keine Zusage zu Produktreife, Serviceumfang, Reaktionszeiten oder einem erreichbaren Sicherheitsniveau ableiten.
+## Was sich daran beurteilen lässt
 
-**Status: HOLD.** Nächster Schritt ist der private Abgleich ausgefüllter technischer Geräte-Laufprotokolle und eine präzise Zuordnung der tatsächlich geprüften Anforderungen. Siehe [Grenzen](LIMITATIONS.md) und [Roadmap](ROADMAP.md).
+Für potenzielle Geschäftskunden und Headhunter wird die technische Denkweise an konkreten Fragen sichtbar: Ist die Anforderung eindeutig? Passt die Beobachtung zur Aussage? Sind notwendige Funktionen und Einschränkungen abgewogen? Ist die Freigabeentscheidung nachvollziehbar?
+
+Die [Kompetenzübersicht](COMPETENCIES.md) ordnet diesen Fragen sechs Fachgebiete zu: Systemverständnis, Prüfplanung, Berechtigungen und Datenschutz, Qualitätsmanagement, Änderungsmanagement sowie technische Kommunikation. Diese Zuordnung ist eine redaktionelle Interpretation der Arbeitsgegenstände (PUB-15); sie kann im Fachgespräch anhand der Quellen und persönlichen Erläuterungen vertieft werden.
+
+## Persönliche Praxis und Entwicklung
+
+Der Projektverantwortliche bestätigt praktische Erfahrung mit der vollständigen erfolgreichen Durchführung der SENTINEL-Prüfprotokolle. Diese Bestätigung bleibt als eigene Aussage sichtbar. Aus ihr werden keine einzelnen selbst beobachteten Fehler, konkreten Geräteumbauten oder zeitlich datierten Lernerlebnisse abgeleitet.
+
+Die Projektunterlagen verbinden mobile Sicherheit mit Qualitätsarbeit. Das gibt einer persönlichen Rückschau einen greifbaren Rahmen: Wie wurde aus einer technischen Anforderung ein Prüfschritt? Welche Entscheidung erwies sich als wichtig? Welche Abweichung führte zu einer Überarbeitung? Die Antworten darauf sollten aus der eigenen Erfahrung des Projektverantwortlichen kommen. Die aktuelle Portfolio-Aufbereitung stellt die fachlichen Anknüpfungspunkte dafür bereit.
+
+## Nächste fachliche Vertiefung
+
+Die nächsten Schritte sind der gezielte Abgleich ausgefüllter technischer Geräte-Laufprotokolle und die Klärung widersprüchlicher Ablaufbeschreibungen. Daraus können konkrete Beobachtungen und persönliche Entscheidungen ergänzt werden. Der [Fahrplan](ROADMAP.md) beschreibt die Abhängigkeiten; die drei Arbeitsproben stehen bereits jetzt als ausgearbeitete Prüffalldesigns für ein Fachgespräch zur Verfügung.

@@ -51,7 +51,14 @@ panel('quality-system','Qualität als dokumentierter Prozess','QM-Quellen geprü
   ['03 / FEHLERKLASSE + REAKTION','A: Freigabe sperren. B: Nacharbeit und Retest.','C: dokumentieren; alle Abnahmekriterien prüfen.'],
   ['04 / ÜBERGABE + ÄNDERUNG','Prüfakte, Freigabe und Revisionsstand zusammenführen.','Gesichtete Vorlagen sind nicht ausgefüllte Abnahmen.','#a25a16']
 ], 'PUB-10 · Prozessnachweis ist kein Geräteprüfergebnis');
+panel('skills','Arbeitsproben aus SENTINEL','Systemdenken · Prüfplanung · Qualitätsarbeit',[
+  ['01 / SYSTEM VERSTEHEN','Gerät, Netzwerk und Dienste getrennt betrachten.','Schutzgrenzen und verbleibende Risiken erklären.'],
+  ['02 / PRÜFUNGEN ENTWERFEN','Anforderung → Sollverhalten → Beobachtung.','Normalfall und Abweichung nachvollziehbar prüfen.'],
+  ['03 / QUALITÄT ENTSCHEIDEN','Fehler bewerten, nacharbeiten und gezielt nachprüfen.','Freigabe anhand dokumentierter Kriterien begründen.'],
+  ['04 / WISSEN VERMITTELN','Abläufe und Entscheidungen verständlich beschreiben.','Projektquellen, bestätigte Praxis und Entwurf trennen.']
+], 'Fachliche Arbeitsprobe · keine Kompetenzbewertung');
 const diagrams = {
+ 'skills': 'flowchart TB\n  A[SENTINEL-Projektquellen] --> B[Systemverständnis]\n  A --> C[Prüfplanung]\n  A --> D[Qualitätsentscheidungen]\n  A --> E[Technische Kommunikation]\n  B --> F[Konkrete Arbeitsproben und Fachgespräch]\n  C --> F\n  D --> F\n  E --> F\n  G[Bestätigte Praxis getrennt von neuen Prüfdesigns] -.-> F\n',
  'architecture': 'flowchart TB\n  A[Gerät: GrapheneOS] --> B[Netz: Mullvad VPN]\n  B --> C[Internet / TLS-Verbindungen]\n  C --> D[Dienst: Proton]\n  E[Betrieb: Updates und Wiederherstellung] -.-> A\n  E -.-> D\n  N[Referenzmodell: tatsächliche Konfiguration OPEN] -.-> A\n',
  'test-flow': 'flowchart TB\n  A[Voraussetzungen und Soll dokumentieren] --> B[Normal- und Ausfallfall prüfen]\n  B --> C[Ist und privaten Originalbeleg sichern]\n  C --> D{Abweichung oder Beleglücke?}\n  D -->|Ja| E[Korrektur oder OPEN / HOLD]\n  E --> B\n  D -->|Nein| F[Quelle prüfen und Status zuweisen]\n  F --> G[Separates menschliches Veröffentlichungsgate]\n',
  'timeline': 'flowchart TB\n  A[2026-08: Handbuch und QM-Dokumenthistorie] --> B[Praktischer Erfolg: OWNER_CONFIRMED / Laufdatum offen]\n  B --> C[2026-10-15: RC1 und ergänzendes Archiv für RC2]\n  C --> D[PLANNED: Originalabgleich und Freigabeprüfung]\n',
@@ -59,4 +66,4 @@ const diagrams = {
  'quality-matrix': 'flowchart TB\n  A[Behauptung] --> B{Nachweislage}\n  B --> V[VERIFIED: konkreter Primärbeleg geprüft]\n  B --> O[OWNER_CONFIRMED: Eigenbestätigung]\n  B --> P[PARTIAL: Teilnachweis]\n  B --> N[OPEN: nicht belegbar]\n  B --> L[PLANNED: geplant]\n'
 };
 for(const [name,body] of Object.entries(diagrams)) fs.writeFileSync(path.join(out,name+'.mmd'),body);
-console.log('Built 5 SVG assets and 5 Mermaid sources; SVGs are rendered independently from Mermaid.');
+console.log('Built 6 SVG assets and 6 Mermaid sources; SVGs are rendered independently from Mermaid.');

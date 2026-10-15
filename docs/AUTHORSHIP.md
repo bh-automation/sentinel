@@ -1,0 +1,11 @@
+# Herkunft und Autorschaft
+
+[Zur Übersicht](../README.md)
+
+Der Projektverantwortliche stellt die historischen SENTINEL-Unterlagen bereit und bestätigt die vollständige erfolgreiche Durchführung der ursprünglichen Prüfprotokolle (**OWNER_CONFIRMED**, PUB-01). Die ursprüngliche Autorschaft jeder einzelnen Datei wurde im Rahmen der Portfolio-Aufbereitung nicht festgestellt.
+
+Die aktuelle Portfolio-Fassung wurde mit Codex erstellt. Dazu gehören die redaktionelle Strukturierung, die aus Quellen abgeleiteten neuen Arbeitsproben, Kompetenzzuordnung, Diagramme und Node-basierte Prüfskripte. Diese Artefakte werden nicht als persönlich vom Projektverantwortlichen programmierte oder allein verfasste historische Arbeit ausgegeben. Die neuen Prüffalldesigns sind **PLANNED** für eine zusätzliche Ausführung (PUB-14).
+
+Die Zuordnung von Fachgebieten zu Projektartefakten ist eine redaktionelle Interpretation (**PARTIAL**, PUB-15). Sie macht Themen im Fachgespräch beurteilbar; sie stellt weder eine unabhängige Kompetenzprüfung noch eine Aussage darüber dar, wie der Projektverantwortliche persönlich KI-Werkzeuge verwendet hat.
+
+Quelleninhalt, persönliche Praxisbestätigung und neue redaktionelle Ableitung bleiben getrennt. Konkrete persönliche Entscheidungen und Lernerfahrungen werden nur als solche ergänzt, wenn der Projektverantwortliche sie selbst beschreibt. Die [Nachweismatrix](EVIDENCE_REGISTER.md) ordnet den Aussagen ihren jeweiligen Status zu.

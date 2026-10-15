@@ -1,54 +1,36 @@
 # SENTINEL
 
-**Mobile Sicherheit mit einem dokumentierten Engineering- und Qualitätssystem.**
+**Mobile Sicherheit verstehen, systematisch prüfen und nachvollziehbar übergeben.**
 
-SENTINEL verbindet eine mobile Sicherheitsumgebung rund um GrapheneOS, Mullvad und Proton mit einem dokumentierten Qualitätssystem: Anforderungen, Arbeitsanweisungen, Sicht- und Funktionsprüfung, Fotodokumentation, Konfigurationsstand, Revision und Übergabe. Die Arbeitsprobe zeigt, wie aus einem technischen Aufbau ein beschreibbarer Prüf- und Freigabeprozess entsteht.
+SENTINEL verbindet GrapheneOS, Mullvad und Proton mit Industrial Engineering: Aus technischen Anforderungen werden Arbeitsanweisungen, Prüfentscheidungen und ein dokumentierter Umgang mit Abweichungen. Das Projekt zeigt Wissen über Systemgrenzen, Berechtigungen und Qualitätsplanung — und macht dieses Wissen an konkreten Arbeitsproben besprechbar.
 
-**Lokaler Entwurf · Veröffentlichungsstatus: HOLD · Dokumentationsstand: 15.10.2026**
+**Erfahrung und Nachweise:** Der Projektverantwortliche bestätigt die vollständige erfolgreiche Durchführung der SENTINEL-Prüfprotokolle (**OWNER_CONFIRMED**, PUB-01). Die folgenden Arbeitsproben wurden von Codex für dieses Portfolio aus den Projektquellen ausgearbeitet; ihre zusätzliche Ausführung ist **PLANNED** (PUB-14). Der Abgleich einzelner ursprünglicher Geräteläufe bleibt offen. [Nachweise](docs/EVIDENCE_REGISTER.md) · [Herkunft](docs/AUTHORSHIP.md) · [Grenzen](docs/LIMITATIONS.md)
 
-[Projektprofil auf GitHub](https://github.com/bh-automation)
+[Projektprofil auf GitHub](https://github.com/bh-automation) · Lokaler Entwurf vom 15.10.2026; Veröffentlichung: **HOLD**.
 
 ![Konzeptionelle SENTINEL-Architektur](assets/architecture.svg)
 
-## In zwei Minuten
+## Drei Arbeitsproben für das Fachgespräch
 
-| Frage | Antwort |
-|---|---|
-| Welches Problem? | Ein technischer Aufbau braucht nachvollziehbare Anforderungen, einen beschriebenen Prüfablauf und einen erkennbaren Umgang mit Abweichungen. |
-| Welcher Lösungsweg? | Das dokumentierte QM-System v1.1 verbindet Arbeitsanweisungen mit Sicht-, Funktions- und Fotoprüfung sowie Revision und Übergabe. [PUB-10](docs/EVIDENCE_REGISTER.md) |
-| Was ist konkret vorhanden? | QM-Vorlagen mit A/B/C-Fehlerklassen, Retest und acht vorgesehenen Pflichtfotos. Die Struktur ist **VERIFIED** als Quelleninhalt; ausgefüllte technische Geräteläufe sind damit nicht belegt. [PUB-10](docs/EVIDENCE_REGISTER.md) |
-| Was bestätigt der Projektverantwortliche? | Die vollständige Durchführung und der Erfolg der SENTINEL-Prüfprotokolle sind **OWNER_CONFIRMED**. Ausgefüllte technische Geräte-Laufprotokolle fehlen weiterhin für den Einzelabgleich. [PUB-01, PUB-03](docs/EVIDENCE_REGISTER.md) |
-| Welche zusätzliche Arbeitsprobe liegt vor? | Ein Druck-/Vektorprotokoll enthält 19 `[OK]`-Markierungen zur grafischen Druckvorbereitung. Das sind Quellenangaben mit Status **PARTIAL**, keine bestandenen mobilen Sicherheitstests. [PUB-11](docs/EVIDENCE_REGISTER.md) |
-| Was ist offen? | Der tatsächlich geprüfte Geräte- und Konfigurationsstand sowie der Abgleich von Vorlage, Beobachtung und Einzelergebnis. |
+| Technische Frage | Ausgearbeiteter Lösungsweg | Sichtbare Engineering-Methode |
+|---|---|---|
+| Was passiert, wenn eine VPN-Verbindung unterbrochen wird? | [VPN-/DNS-Prüfdesign](docs/WORK_SAMPLES.md#arbeitsprobe-1-vpn-und-dns-pruefen): Voraussetzungen, Negativtest, Beobachtungsgrenzen und Wiederverbindung. | Abhängigkeiten verstehen, Normal- und Fehlerzustände unterscheiden, passende Nachweise wählen. |
+| Welche App benötigt welche Freigabe in welchem Profil? | [Profil- und Berechtigungsmatrix](docs/WORK_SAMPLES.md#arbeitsprobe-2-profile-und-berechtigungen): begründete Freigaben, Funktionskompromisse und gezielte Retests. | Systemgrenzen modellieren, Berechtigungen abwägen und Änderungen kontrollieren. |
+| Wann darf ein Befund geschlossen und eine Freigabe erteilt werden? | [Abweichungsentscheidung](docs/WORK_SAMPLES.md#arbeitsprobe-3-abweichung-und-wiederfreigabe): A/B/C-Regeln, Nacharbeit, Retest und dokumentierte Entscheidung. | Qualitätsanforderungen in eine verständliche Entscheidungslogik übersetzen. |
+
+## Engineering im Projekt
+
+Das dokumentierte QM-System v1.1 verbindet Anforderungen, Arbeitsanweisungen, Sicht-/Funktionsprüfungen, Fotodokumentation, Konfigurationsstand, Revision und Übergabe. Es sieht Fehlerklassen, Nacharbeit und erneute Prüfung vor. Damit reicht das Projekt über die Auswahl einzelner Sicherheitsprodukte hinaus: Es behandelt auch, wie technische Arbeit kontrollierbar und verständlich wird. [Qualitätssystem](docs/QUALITY_SYSTEM.md)
+
+Das Architekturmodell unterscheidet Geräteschutz, Netzverbindung und Kommunikation. Ein VPN-Zustand beantwortet eine andere Frage als eine App-Berechtigung oder der Verschlüsselungsweg einer E-Mail. Diese Trennung hilft, Anforderungen präzise zu formulieren und Prüfungen auf die passende Ebene zu richten. [Architektur](docs/ARCHITECTURE.md)
 
 ## Für Geschäftskunden und Headhunter
 
-Die Arbeitsprobe verbindet IT-Sicherheit mit Industrial Engineering: Anforderungen werden in Arbeits- und Prüfschritte übersetzt, Abweichungen klassifiziert und Nachprüfung sowie Übergabe vorgesehen. Geschäftskunden und Headhunter können so konkrete Dokumentations- und Qualitätsarbeit beurteilen.
+SENTINEL bietet einen konkreten Gesprächseinstieg zu Systemverständnis, Prüfplanung, Qualitätsmanagement und technischer Dokumentation. Die [Kompetenzübersicht](docs/COMPETENCIES.md) verbindet sechs Fachgebiete mit Projektartefakten und nachvollziehbaren Engineering-Handlungen. Die [Fallstudie](docs/CASE_STUDY.md) erklärt Problem, Lösungsweg und persönliche Praxisbestätigung im Zusammenhang.
 
-Für ein erstes Fachgespräch liefert das Portfolio drei konkrete Arbeitsproben:
+## Vertiefung
 
-- **Systemverständnis:** Das Architekturmodell erklärt Komponenten, Zuständigkeiten und Vertrauensgrenzen.
-- **Qualitätssicherung:** Das dokumentierte QM-System verbindet Prüfvorlagen, Fehlerklassen, Retest und Freigabe.
-- **Technische Kommunikation:** Die Fallstudie macht Entscheidungen und offene Punkte auch ohne Kenntnis des ursprünglichen Handbuchs verständlich.
-
-Das Projekt ist ein Gesprächseinstieg über technische Problemlösung und persönliche Entwicklung. Es stellt kein freigegebenes Kundenprodukt und keinen Nachweis einer unabhängigen Zertifizierung dar.
-
-## Projektunterlagen
-
-- [Fallstudie: Problem, Vorgehen und Entwicklung](docs/CASE_STUDY.md)
-- [Qualitätssystem: Anforderungen bis Übergabe](docs/QUALITY_SYSTEM.md)
-- [Architektur und Vertrauensgrenzen](docs/ARCHITECTURE.md)
-- [Nachweisregister und Quellenstatus](docs/EVIDENCE_REGISTER.md)
-- [Prüfmethode und Abnahmekriterien](docs/TEST_METHOD.md)
-- [Security](SECURITY.md) und [Grenzen](docs/LIMITATIONS.md)
-- [Chronologie](docs/TIMELINE.md), [Projekthistorie](docs/PROJECT_HISTORY.md) und [Roadmap](docs/ROADMAP.md)
-
-## Nachweise lesen
-
-**VERIFIED** bedeutet: Der jeweils genannte Primärnachweis wurde überprüft. Der Status gilt nur für die konkrete Aussage, beispielsweise die Existenz eines Dokuments. **OWNER_CONFIRMED** kennzeichnet die Bestätigung durch den Projektverantwortlichen. **PARTIAL** bedeutet teilweise nachgewiesen, **PLANNED** geplant und **OPEN** derzeit nicht belegbar.
-
-Dokumentenprüfung und Portfolio-Prüfungen sind kein unabhängiges Audit der mobilen Umgebung. QM-Vorlagen belegen den dokumentierten Prozess; das Druckprotokoll beschreibt einen gesonderten grafischen Teilprozess. Beide Nachweisarten sind von ausgefüllten technischen Geräte-Laufprotokollen zu trennen. [PUB-10, PUB-11](docs/EVIDENCE_REGISTER.md)
-
-## Nächster Freigabeschritt
-
-Ausgefüllte technische Geräte-Laufprotokolle privat prüfen, widersprüchliche Ablaufbeschreibungen abgleichen und ausschließlich bereinigte, freigegebene Ableitungen ergänzen. Erst nach den verbleibenden Nachweis- und Datenschutzprüfungen kann eine gesonderte Veröffentlichungsentscheidung erfolgen. Die lokale Vorbereitung umfasst keinen Push und keine Veröffentlichung.
+- [Arbeitsproben](docs/WORK_SAMPLES.md) und [Kompetenzen](docs/COMPETENCIES.md)
+- [Qualitätssystem](docs/QUALITY_SYSTEM.md), [Prüfmethode](docs/TEST_METHOD.md) und [Bedrohungsmodell](docs/THREAT_MODEL.md)
+- [Architekturentscheidungen](docs/DECISIONS.md), [Chronologie](docs/TIMELINE.md) und [Projekthistorie](docs/PROJECT_HISTORY.md)
+- [Roadmap](docs/ROADMAP.md), [Security](SECURITY.md) und [Nachweisregister](docs/EVIDENCE_REGISTER.md)

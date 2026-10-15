@@ -12,6 +12,7 @@ const results=[];
 const add=(id,ok,detail)=>results.push({id,result:ok?'PASS':'FAIL',detail});
 const docs=[...content].filter(([f])=>f.endsWith('.md'));
 const required=['README.md','SECURITY.md','DISCLAIMER.md','docs/CASE_STUDY.md','docs/ARCHITECTURE.md','docs/THREAT_MODEL.md','docs/DECISIONS.md','docs/LIMITATIONS.md','docs/TEST_METHOD.md','docs/TIMELINE.md','docs/PROJECT_HISTORY.md','docs/ROADMAP.md','docs/QUALITY_SYSTEM.md','docs/EVIDENCE_REGISTER.md','qa/REDTEAM_REPORT.md','qa/RELEASE_CHECKLIST.md','linkedin/POST_DRAFT.md','linkedin/PROJECT_DESCRIPTION.md'];
+required.push('docs/COMPETENCIES.md','docs/WORK_SAMPLES.md','docs/AUTHORSHIP.md');
 add('structure',required.every(f=>fs.existsSync(path.join(root,f))),{missing:required.filter(f=>!fs.existsSync(path.join(root,f)))});
 add('allowlist',files.every(f=>!fs.lstatSync(f).isSymbolicLink() && (/\.(md|mmd|svg|mjs|json)$/.test(f)||['.gitignore','.gitattributes'].includes(rel(f)))),{files:files.length});
 const leaks=[];
@@ -22,15 +23,31 @@ const privacy=[];
 for(const [f,s] of docs) if(/(?:\b[A-Z]:[\\/]|\/Users\/|\/home\/|[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}|\b(?:IMEI|serial number|Seriennummer)\s*[:=]\s*\w{6,})/i.test(s)) privacy.push(rel(f));
 add('private-literals',privacy.length===0,{findings:privacy,scope:'No semantic completeness guarantee.'});
 const broken=[];
+const fragmentIssues=[];
+let fragmentCount=0;
+function markdownAnchors(source) {
+  const text=source.replace(/^(```|~~~)[\s\S]*?^\1[^\n]*$/gm,'');
+  const anchors=new Set([...text.matchAll(/<a\s+[^>]*id=["']([^"']+)["'][^>]*>/g)].map(m=>m[1]));
+  const counts=new Map();
+  for(const m of text.matchAll(/^#{1,6}\s+(.+?)\s*#*\s*$/gm)) {
+    const slug=m[1].replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').toLowerCase().replace(/[^\p{L}\p{N}\p{M}_ -]/gu,'').replace(/ /g,'-');
+    const n=counts.get(slug)||0; counts.set(slug,n+1); anchors.add(slug+(n?'-'+n:''));
+  }
+  return anchors;
+}
 const external=new Set();
 for(const [f,s] of docs) for(const m of s.matchAll(/!?\[[^\]]*\]\(([^)]+)\)/g)) {
   const href=m[1].split(/\s+"/)[0];
   if(/^https:\/\//.test(href)){external.add(href);continue;}
   if(/^[a-z]+:/i.test(href)){broken.push({file:rel(f),href,reason:'unsupported scheme'});continue;}
   const target=decodeURIComponent(href.split('#')[0]);
-  if(target && (!path.resolve(path.dirname(f),target).startsWith(root+path.sep)||!fs.existsSync(path.resolve(path.dirname(f),target)))) broken.push({file:rel(f),href,reason:'missing or outside repo'});
+  const resolved=target?path.resolve(path.dirname(f),target):f;
+  if(target && (!resolved.startsWith(root+path.sep)||!fs.existsSync(resolved))) {broken.push({file:rel(f),href,reason:'missing or outside repo'});continue;}
+  const fragment=href.includes('#')?decodeURIComponent(href.slice(href.indexOf('#')+1)):'';
+  if(fragment && resolved.endsWith('.md')) {fragmentCount++;if(!markdownAnchors(content.get(resolved)||'').has(fragment))fragmentIssues.push({file:rel(f),href,reason:'missing Markdown fragment'});}
 }
-add('local-links',broken.length===0,{broken,externalUrls:[...external].sort(),scope:'Local files only; anchors and external HTTP status are not checked.'});
+add('local-links',broken.length===0,{broken,externalUrls:[...external].sort(),scope:'Local files only; external HTTP status is not checked.'});
+add('local-fragments',fragmentIssues.length===0,{checked:fragmentCount,issues:fragmentIssues,scope:'Explicit HTML anchors and simple Markdown headings; not a full GFM renderer.'});
 const lint=[];
 for(const [f,s] of docs){if(s.includes('\ufffd'))lint.push(rel(f)+': replacement character');if((s.match(/^```/gm)||[]).length%2)lint.push(rel(f)+': unbalanced code fence');if(!/^# /m.test(s))lint.push(rel(f)+': no heading');const lines=s.split(/\r?\n/);for(let i=1;i<lines.length;i++)if(/^- /.test(lines[i])&&lines[i-1].trim()&&!/^[-*] |^\s+/.test(lines[i-1]))lint.push(rel(f)+': no blank line before list at '+(i+1));}
 add('markdown-basic',lint.length===0,{findings:lint,scope:'Basic structural lint, not markdownlint.'});

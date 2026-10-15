@@ -1,15 +1,17 @@
 # LinkedIn-Projektbeschreibung — Entwurf
 
-**Titel:** SENTINEL — Mobile Sicherheit nachvollziehbar dokumentieren
+**Titel:** SENTINEL — Mobile Sicherheit, Prüfplanung und Qualitätsarbeit
 
 **Status:** Lokaler Entwurf; Veröffentlichung HOLD.
 
 **Beschreibung:**
 
-Persönliches Engineering-Projekt rund um GrapheneOS, Mullvad und Proton. Ein dokumentiertes QM-System v1.1 verbindet Anforderungen, Arbeitsanweisungen, Sicht-/Funktionsprüfung, Fotodokumentation, A/B/C-Fehlerklassen, Retest, Revision und Übergabe. Die Portfolio-Fassung stellt diese Arbeitsprobe zusammen mit Architekturmodell, Nachweisregister, Chronologie und dokumentierten Grenzen dar.
+Persönliches Engineering-Projekt rund um GrapheneOS, Mullvad und Proton. Das dokumentierte QM-System verbindet Anforderungen, Arbeitsanweisungen, Sicht-/Funktionsprüfung, A/B/C-Fehlerklassen, Retest, Revision und Übergabe.
 
-Die QM-Struktur ist als Quelleninhalt geprüft; eine ausgefüllte Anwendung der Vorlagen wird damit nicht behauptet. Die vollständige Durchführung und der Erfolg der SENTINEL-Prüfprotokolle sind durch den Projektverantwortlichen bestätigt. Der Einzelabgleich ausgefüllter technischer Geräte-Laufprotokolle ist noch offen. Die Fallstudie dient Gesprächen mit potenziellen Geschäftskunden und Headhuntern; sie enthält keine Zusage einer Produkt- oder Servicefreigabe.
+Drei ausgearbeitete Arbeitsproben machen die technische Denkweise besprechbar: ein VPN-/DNS-Prüfdesign, eine Profil- und Berechtigungsmatrix mit begründeter Ausnahme sowie eine Abweichungsentscheidung mit Wiederfreigabekriterien. Eine Kompetenzübersicht verbindet diese Gegenstände mit Systemverständnis, Prüfplanung, Qualitätsmanagement und technischer Kommunikation.
 
-**Thematische Schwerpunkte:** Industrial Engineering, Systemdokumentation, Qualitätsmanagement, Prüfplanung, IT-Sicherheit.
+Die ursprünglichen SENTINEL-Prüfprotokolle sind als vollständig erfolgreich durchgeführt vom Projektverantwortlichen bestätigt. Die aktuelle Portfolio-Fassung und ihre zusätzlichen Arbeitsprobendesigns wurden mit Codex aus den Quellen aufbereitet; die neuen Fälle werden nicht als historische Durchführung oder alleinige persönliche Autorschaft ausgegeben.
 
-**Link:** Erst nach gesonderter Veröffentlichungsfreigabe und Prüfung des tatsächlich bestehenden Repositorys ergänzen.
+**Thematische Schwerpunkte:** Industrial Engineering, Systemverständnis, Prüfplanung, Qualitätsmanagement, Berechtigungen, technische Dokumentation.
+
+**Link:** Nach gesonderter Veröffentlichungsfreigabe und Prüfung des tatsächlich bestehenden Repositorys ergänzen.

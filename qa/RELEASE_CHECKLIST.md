@@ -1,6 +1,6 @@
 # Release-Checkliste
 
-Stand: 2026-10-15, RC2. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
+Stand: 2026-10-15, RC3. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
 
 ## Nachweise und Datenschutz
 
@@ -18,6 +18,7 @@ Stand: 2026-10-15, RC2. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröff
 - [x] Fallstudie, Architektur, Grenzen, Historie und Testmethode erstellt.
 - [x] GitHub-Profilvorschlag getrennt vom Repository vorbereitet.
 - [x] LinkedIn-Entwürfe mit denselben Beleggrenzen erstellt.
+- [x] Fachliche Arbeitsproben und Kompetenzzuordnung ergänzt; Herkunft und persönliche Praxisbestätigung getrennt dargestellt.
 - [ ] Alle 50 Red-Team-Prüfungen ohne offene HIGH/CRITICAL-Befunde abgeschlossen.
 - [ ] Darstellung auf GitHub sowie mobil endgültig visuell abgenommen.
 - [ ] Privaten Meldekanal festgelegt.

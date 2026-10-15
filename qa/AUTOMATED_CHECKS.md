@@ -1,6 +1,6 @@
 # Automatisierte Prüfungen und Werkzeuggrenzen
 
-Prüfdatum: 2026-10-15, Kandidat RC2. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit. Die elf Dateichecks wurden nach der Quellenaufnahme erneut ausgeführt; unveränderte technische Prüflogik und Negativkontrollen stammen aus RC1.
+Prüfdatum: 2026-10-15, Kandidat RC3. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit. Der Prüfumfang umfasst jetzt zwölf Dateichecks einschließlich lokaler Sprungmarken. Unveränderte Secret-/Pfad-/SVG-Prüflogik und deren vier Negativkontrollen stammen aus RC1; für die neue Sprungmarkenprüfung gibt es einen eigenen positiven und negativen Kontrolllauf.
 
 ## Reproduktion
 
@@ -21,7 +21,8 @@ git diff --cached --check
 | Dateitypen | Positivliste und Ausschluss symbolischer Links | Nur aktueller Dateibaum |
 | Secrets | Muster für private Schlüssel, Tokens, JWT und zugewiesene Geheimnisse | Heuristik; kein vollständiger Gitleaks-Lauf |
 | Private Angaben | Suche nach lokalen Pfaden, E-Mail-Adressen und zugewiesenen Gerätekennungen | Indirekte Personenbezüge benötigen manuelle Prüfung |
-| Links | Lokale Markdown-Ziele vorhanden und innerhalb des Repositorys | Keine Ankerprüfung und kein automatischer HTTP-Gesamtcheck |
+| Links | Lokale Markdown-Ziele vorhanden und innerhalb des Repositorys | Kein automatischer HTTP-Gesamtcheck |
+| Sprungmarken | Verlinkte explizite HTML-Anker und einfache Markdown-Überschriften vorhanden | Begrenzte Slug-Regeln; kein vollständiger GitHub-Markdown-Renderer |
 | Markdown | Überschriften, Codeblockpaare, Listenabstände, Ersatzzeichen | Eigener Basischeck, kein vollständiger Markdownlint-Lauf |
 | SVG | Titel, Beschreibung, Viewbox; keine aktiven oder externen Ressourcen | Zusätzlicher XML-Parser- und Sichtcheck separat |
 | Status | Fünf vereinbarte Definitionen vorhanden | Semantik durch Red Team geprüft |
@@ -37,7 +38,7 @@ Zusätzliche Negativkontrollen wurden in einer getrennten privaten Kopie durchge
 
 ## Darstellung und Metadaten
 
-Fünf eigene SVG-Dateien wurden als XML geprüft und mit einem lokal installierten SVG-Renderer in 390 und 1280 Pixel Breite rasterisiert. Die PNG-Vorschauen bleiben außerhalb dieses Repositorys. In RC2 wurden die neue QM-Grafik sowie die geänderte Timeline und Qualitätsmatrix erneut gesichtet; unveränderte Architektur-/Testflussgrafiken behalten den RC1-Sichtbefund. Keine abgeschnittenen Zeilen oder Überlagerungen in den betrachteten Ansichten. Die Textdokumente bieten dieselben Inhalte ohne Skalierungszwang. Die Sichtprüfung ist keine vollständige Barrierefreiheitsprüfung.
+Sechs eigene SVG-Dateien sind vorhanden. Die neue Arbeitsproben-Grafik wurde in RC3 bei 390 und 1280 Pixel Breite rasterisiert und gesichtet. Für die fünf unveränderten Motive gelten die RC1-/RC2-Sichtbefunde weiter. Die PNG-Vorschauen bleiben außerhalb dieses Repositorys. Keine abgeschnittenen Zeilen oder Überlagerungen in den betrachteten Ansichten. Die Textdokumente bieten dieselben Inhalte ohne Skalierungszwang. Die Sichtprüfung ist keine vollständige Barrierefreiheitsprüfung.
 
 Die PNGs sind Rastervorschauen der SVGs, keine Browser- oder GitHub-Screenshots. Für eine tatsächliche GitHub- und Browseransicht stand kein steuerbarer Browser zur Verfügung; diese Prüfung bleibt **HOLD**. Der erste Downloadversuch des lokalen Renderers scheiterte an Sandbox-Zugriffsbeschränkungen; der genehmigte Wiederholungsversuch war erfolgreich. Der Renderer ist keine Abhängigkeit der öffentlichen Build-Skripte.
 

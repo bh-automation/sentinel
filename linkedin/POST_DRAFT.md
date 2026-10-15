@@ -1,27 +1,27 @@
 # LinkedIn-Beitragsentwurf
 
-**Entwurf · HOLD · keine Veröffentlichung freigegeben.**
+**Lokaler Entwurf · Veröffentlichung HOLD.**
 
 ---
 
-Wie wird aus einem technischen Sicherheitsprojekt eine nachvollziehbare Arbeitsprobe?
+Wie werden technische Anforderungen zu nachvollziehbaren Prüfentscheidungen?
 
-SENTINEL verbindet eine mobile Sicherheitsumgebung rund um GrapheneOS, Mullvad und Proton mit einem dokumentierten Qualitätssystem. Im Mittelpunkt steht die Verbindung von IT-Sicherheit und Industrial Engineering: Anforderungen formulieren, Arbeitsabläufe beschreiben, Prüfungen planen und mit Abweichungen systematisch umgehen.
+Mein Projekt SENTINEL verbindet mobile Sicherheit rund um GrapheneOS, Mullvad und Proton mit Industrial Engineering. Die Projektunterlagen behandeln neben dem technischen Aufbau auch Arbeitsanweisungen, Sicht- und Funktionsprüfung, Fehlerklassen, Retest und Übergabe.
 
-Die vorliegenden QM-Unterlagen machen den Ansatz konkret:
+Für das Portfolio machen drei ausgearbeitete Beispiele diesen Ansatz greifbar:
 
-- Sicht- und Funktionsprüfungen mit vorgesehener Fotodokumentation.
-- A/B/C-Fehlerklassen, Nacharbeit und Retest.
-- Dokumentation von Konfigurationsstand, Revision und Übergabe.
+- **VPN und DNS:** Normalbetrieb, Unterbrechung und Wiederanlauf getrennt betrachten und passende Beobachtungen festlegen.
+- **Profile und Berechtigungen:** Den Funktionsbedarf einer App mit begründeten Freigaben und gezielten Retests verbinden.
+- **Abweichungen und Freigabe:** Fehlerklasse, Nacharbeit, Nachprüfung und vollständige Nachweise zu einer nachvollziehbaren Entscheidung zusammenführen.
 
-Die QM-Struktur ist in den Quellen dokumentiert. Vorlagen sind jedoch noch kein Nachweis ihrer Ausführung. Die vollständige Durchführung und den Erfolg der SENTINEL-Prüfprotokolle habe ich als Projektverantwortlicher bestätigt; der Einzelabgleich mit ausgefüllten technischen Geräte-Laufprotokollen bleibt für diese Portfolio-Fassung offen.
+Die vollständige erfolgreiche Durchführung der ursprünglichen SENTINEL-Prüfprotokolle ist von mir als Projektverantwortlichem bestätigt. Die aktuelle Portfolio-Aufbereitung und die zusätzlichen Beispielausarbeitungen entstanden mit Codex aus den Projektquellen. Diese neuen Designs sind keine historischen Testläufe.
 
-Die Fallstudie verbindet Architektur, Qualitätssystem, Nachweisregister und dokumentierte Grenzen. Sie bietet potenziellen Geschäftskunden und Headhuntern eine konkrete Arbeitsprobe zu technischer Strukturierung, Qualitätsplanung und verständlicher Dokumentation.
+Damit entsteht ein konkreter Gesprächseinstieg für potenzielle Geschäftskunden und Headhunter: Systemverständnis, Prüfplanung, Qualitätsmanagement und verständliche technische Dokumentation lassen sich an Arbeitsgegenständen diskutieren.
 
-Ich freue mich auf den fachlichen Austausch über nachvollziehbare Systemdokumentation und Qualitätssicherung in technischen Projekten.
+Ich freue mich auf den fachlichen Austausch über diese Verbindung von Technik und Qualitätsarbeit.
 
-#IndustrialEngineering #TechnischeDokumentation #Qualitätssicherung #ITSicherheit
+#IndustrialEngineering #Qualitätsmanagement #TechnischeDokumentation #ITSicherheit
 
 ---
 
-Vor Verwendung: persönliche Formulierungen bestätigen, Nachweisstand aktualisieren und nur nach gesonderter Freigabe einen tatsächlich existierenden Repository-Link ergänzen. Der Text behauptet keine unabhängige Auditierung und keine Kundenproduktreife.
+Vor Verwendung persönliche Formulierungen durchsehen und nur nach gesonderter Freigabe einen tatsächlich existierenden Repository-Link ergänzen. Die Grenzen und die Herkunft der Arbeitsproben werden im Portfolio nachvollziehbar beschrieben.
