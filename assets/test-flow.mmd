@@ -1,0 +1,8 @@
+flowchart TB
+  A[Voraussetzungen und Soll dokumentieren] --> B[Normal- und Ausfallfall prüfen]
+  B --> C[Ist und privaten Originalbeleg sichern]
+  C --> D{Abweichung oder Beleglücke?}
+  D -->|Ja| E[Korrektur oder OPEN / HOLD]
+  E --> B
+  D -->|Nein| F[Quelle prüfen und Status zuweisen]
+  F --> G[Separates menschliches Veröffentlichungsgate]

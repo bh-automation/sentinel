@@ -1,0 +1,11 @@
+{
+  "name": "sentinel-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local evidence-aware SENTINEL portfolio candidate",
+  "scripts": {
+    "build": "node scripts/build-visuals.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

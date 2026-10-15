@@ -1,0 +1,7 @@
+flowchart TB
+  A[Gerät: GrapheneOS] --> B[Netz: Mullvad VPN]
+  B --> C[Internet / TLS-Verbindungen]
+  C --> D[Dienst: Proton]
+  E[Betrieb: Updates und Wiederherstellung] -.-> A
+  E -.-> D
+  N[Referenzmodell: tatsächliche Konfiguration OPEN] -.-> A

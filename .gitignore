@@ -1,0 +1,13 @@
+# Originals and private release material never belong in this repository.
+private/
+originals/
+release/
+*.zip
+*.pdf
+*.docx
+*.xlsx
+*.log
+.env*
+node_modules/
+.DS_Store
+Thumbs.db
