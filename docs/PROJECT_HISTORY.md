@@ -6,7 +6,7 @@
 
 Der zuerst geprüfte Handbuchbestand umfasst 37 Markdown-Dateien: 36 nummerierte Dateien und eine Übersicht (PUB-02). Der darin genannte Stand August 2026 ist als Dokumentangabe nachvollziehbar (PUB-02). Leere Abnahme- und Deployment-Checklisten zeigen vorgesehene Prüfstrukturen (PUB-02).
 
-Der Projektverantwortliche bestätigt die vollständige und erfolgreiche Durchführung der SENTINEL-Prüfprotokolle (PUB-01). Ausgefüllte technische Geräte-Laufprotokolle fehlen weiterhin für den Einzelabgleich (PUB-03). Die vollständige Zuordnung früherer Auftrags- und Ablaufunterlagen bleibt gesondert zu prüfen (PUB-08).
+Der Projektverantwortliche bestätigt die vollständige und erfolgreiche Durchführung der SENTINEL-Prüfprotokolle sowie den Konfigurationsabschluss und die erfolgreiche Inbetriebnahme (OWNER_CONFIRMED, PUB-01). Die ergänzende Bestätigung erfolgte am 15.10.2026; der ursprüngliche Inbetriebnahmetag wurde nicht genannt. Ausgefüllte technische Geräte-Laufprotokolle fehlen weiterhin für den Einzelabgleich (PUB-03). Die vollständige Zuordnung früherer Auftrags- und Ablaufunterlagen bleibt gesondert zu prüfen (PUB-08).
 
 ## Zusätzlich geprüfter Bestand
 

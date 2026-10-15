@@ -17,7 +17,7 @@ SENTINEL verbindet mobile Sicherheit mit Prüfplanung, Qualitätsmanagement und 
 
 ## Persönliche Erfahrung im Gespräch
 
-Die vollständige erfolgreiche Durchführung der ursprünglichen SENTINEL-Prüfprotokolle ist durch den Projektverantwortlichen bestätigt (**OWNER_CONFIRMED**, PUB-01). Fachgespräche können daran anknüpfen: Welche Prüfkriterien waren maßgeblich? Wie wurde mit Abweichungen umgegangen? Welche Funktion erforderte eine besondere Freigabe?
+Die vollständigen Tests, die abgeschlossene Konfiguration und die erfolgreiche Inbetriebnahme von SENTINEL sind durch den Projektverantwortlichen bestätigt (**OWNER_CONFIRMED**, PUB-01). Fachgespräche können daran anknüpfen: Welche Prüfkriterien waren maßgeblich? Wie wurde mit Abweichungen umgegangen? Welche Funktion erforderte eine besondere Freigabe?
 
 Konkrete persönliche Entscheidungen und Lernmomente werden in eigenen Worten ergänzt, sobald der Projektverantwortliche sie beschreibt. Bis dahin werden weder einzelne Erlebnisse noch berufliche Zeiträume oder erreichte Leistungssteigerungen zugeschrieben.
 

@@ -6,7 +6,7 @@
 
 | Bereich | Aktueller Stand | Konsequenz |
 |---|---|---|
-| Gesamterfolg der bestehenden Prüfprotokolle | **OWNER_CONFIRMED**, PUB-01. | Als Bestätigung des Projektverantwortlichen zitierbar; kein unabhängiger Auditbefund. |
+| Vollständige Tests, Konfiguration und erfolgreiche Inbetriebnahme | **OWNER_CONFIRMED**, PUB-01. | Als Bestätigung des Projektverantwortlichen zitierbar; kein unabhängiger Auditbefund. |
 | Früherer Handbuchbestand | **PARTIAL**, PUB-02, für Inventar von 37 Markdown-Dateien und inhaltliche Sichtung ausgewählter Dokumente. | Getrennt vom neu geprüften Handbuchbestand mit 40 Markdown-Dateien. |
 | Zusätzliches Paket | **VERIFIED**, PUB-09, für Inventar von 73 Dateien; darin Handbuch mit 40 Markdown-Dateien und QM mit 13 Markdown-Dateien plus einer CSV-Datei. | Dateianzahlen sind keine Testanzahlen; ein Inventar verifiziert keine Implementierung. |
 | QM-System v1.1 | **VERIFIED**, PUB-10, für dokumentierte Struktur und Kriterien. | Vorlagen, Fehlerklassen, Retest und acht Pflichtfotos sind beschrieben; deren tatsächliche Anwendung ist damit nicht belegt. |
@@ -16,7 +16,7 @@
 | Prüfvorlagen | **PARTIAL**, PUB-02, für leere Pre-Delivery- und Deployment-Checklisten. | Vorlagen zeigen eine beabsichtigte Struktur; keine ausgefüllten Laufnachweise. |
 | Ausgefüllte technische Geräte-Laufprotokolle | **OPEN**, PUB-03. | Kein Einzelabgleich konkreter Soll-/Ist-Ergebnisse, Geräteprüfungen oder Fehlerzustände möglich. |
 | Benanntes Starterpaket und vollständiger früherer Auftrags-/Ablaufbestand | **OPEN**, PUB-08. | Das benannte Starterpaket ist nicht zugeordnet. Das neue Paket mit 73 Dateien wurde geprüft; es belegt keine vollständige Übernahme aller früheren Aufträge. |
-| Konfiguration und Versionen | **OPEN** für den tatsächlich geprüften Stand. | Keine konkreten Einstellungen oder Versionsstände als installiert bestätigt. |
+| Konfigurationsabschluss und Detailstand | Abschluss **OWNER_CONFIRMED**, PUB-01; einzelne Werte und Versionen **OPEN**. | Das Produkt ist laut Projektverantwortlichem vollständig konfiguriert und erfolgreich in Betrieb. Der Einzelabgleich konkreter Einstellungen und Versionsstände steht aus. |
 | Quantitative Wirkung | **OPEN**. | Keine Sicherheitsquote, Risikoreduktion, Verfügbarkeit oder Zeitersparnis angegeben. |
 | Öffentliche Reproduzierbarkeit | **PARTIAL**: Methode ist beschrieben, Originalnachweise bleiben privat und müssen ergänzt werden. | Leser können das Vorgehen beurteilen; die ursprüngliche Durchführung nicht vollständig anhand dieses Repositorys reproduzieren. |
 

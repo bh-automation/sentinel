@@ -2,7 +2,7 @@
 
 [Zur Übersicht](../README.md)
 
-Der Projektverantwortliche stellt die historischen SENTINEL-Unterlagen bereit und bestätigt die vollständige erfolgreiche Durchführung der ursprünglichen Prüfprotokolle (**OWNER_CONFIRMED**, PUB-01). Die ursprüngliche Autorschaft jeder einzelnen Datei wurde im Rahmen der Portfolio-Aufbereitung nicht festgestellt.
+Der Projektverantwortliche stellt die historischen SENTINEL-Unterlagen bereit und bestätigt vollständige Tests und Konfiguration sowie die erfolgreiche Inbetriebnahme von SENTINEL einschließlich der erfolgreichen ursprünglichen Prüfprotokolle (**OWNER_CONFIRMED**, PUB-01). Die ursprüngliche Autorschaft jeder einzelnen Datei wurde im Rahmen der Portfolio-Aufbereitung nicht festgestellt.
 
 Die aktuelle Portfolio-Fassung wurde mit Codex erstellt. Dazu gehören die redaktionelle Strukturierung, die aus Quellen abgeleiteten neuen Arbeitsproben, Kompetenzzuordnung, Diagramme und Node-basierte Prüfskripte. Diese Artefakte werden nicht als persönlich vom Projektverantwortlichen programmierte oder allein verfasste historische Arbeit ausgegeben. Die neuen Prüffalldesigns sind **PLANNED** für eine zusätzliche Ausführung (PUB-14).
 

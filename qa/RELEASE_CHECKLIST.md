@@ -1,6 +1,6 @@
 # Release-Checkliste
 
-Stand: 2026-10-15, RC3. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
+Stand: 2026-10-15, RC4. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
 
 ## Nachweise und Datenschutz
 
@@ -12,6 +12,8 @@ Stand: 2026-10-15, RC3. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröff
 - [ ] Ausgefüllte Originalprüfprotokolle vollständig abgeglichen.
 - [ ] Aktuelle Versionen und tatsächliche Konfiguration mit Originalbelegen zugeordnet.
 - [ ] Frühere Masterauftrag-/Loop-Unterlagen und Starterpaket abgeglichen.
+
+- [x] Vollständige Tests und Konfiguration sowie erfolgreiche Inbetriebnahme als OWNER_CONFIRMED dokumentiert.
 
 ## Qualität und Darstellung
 

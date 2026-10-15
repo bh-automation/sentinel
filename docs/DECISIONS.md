@@ -17,6 +17,8 @@ Die technische Grundlage und ihre Herstellerquellen stehen im [Bedrohungsmodell]
 
 Jede konkrete Einstellungsbehauptung benötigt eine Quellen-ID, einen sachlich passenden Ausschnitt, ein Prüfdatum und eine Beschreibung der Beobachtung. Jede Testergebnisbehauptung benötigt zusätzlich Soll, Ist und Grenzen des Verfahrens. Ein nachträglicher Test erhält sein tatsächliches Datum. Fehlende Informationen bleiben **OPEN**, eingeschränkt passende Belege **PARTIAL**. Geplante Nachweise bleiben **PLANNED**, bis sie durchgeführt und geprüft wurden.
 
+Die vollständige Konfiguration und erfolgreiche Inbetriebnahme des Produkts sind **OWNER_CONFIRMED** (PUB-01). Die OPEN-Einträge der Tabelle betreffen die Zuordnung konkreter Implementierungsnachweise; sie stellen den bestätigten Produktabschluss nicht infrage.
+
 ## Bewusst offene Entscheidungen
 
 Anzahl der Profile, installierte App-/OS-Versionen, aktivierte Zusatzfunktionen, Wiederherstellungskonfiguration und Wartungsrhythmus sind ohne passende Originalbelege **OPEN**. Hier werden weder optimale Einstellungen noch bereits realisierte Funktionen unterstellt.

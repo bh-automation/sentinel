@@ -8,7 +8,7 @@ Eine mobile Sicherheitsumgebung umfasst mehrere Ebenen: das Gerät mit seinen Ap
 
 SENTINEL verbindet diese technischen Fragen mit einem dokumentierten Qualitätssystem. Das Ergebnis ist ein Arbeitsansatz, der Anforderungen, Ausführungsvorgaben, Prüfung, Abweichungen und Übergabe zusammen betrachtet.
 
-**Einordnung:** Die ursprünglichen Prüfprotokolle wurden nach Bestätigung des Projektverantwortlichen vollständig erfolgreich durchgeführt (**OWNER_CONFIRMED**, PUB-01). Die hier dargestellten zusätzlichen Arbeitsproben und ihre Erläuterungen wurden von Codex aus den Quellen für das Portfolio ausgearbeitet; ihre Ausführung ist **PLANNED** (PUB-14). Einzelne historische Geräteläufe sind weiterhin abzugleichen. [Herkunft und Autorschaft](AUTHORSHIP.md) · [Nachweisregister](EVIDENCE_REGISTER.md) · [Grenzen](LIMITATIONS.md)
+**Einordnung:** SENTINEL wurde nach Bestätigung des Projektverantwortlichen vollständig getestet und konfiguriert sowie erfolgreich in Betrieb genommen; die ursprünglichen Prüfprotokolle wurden erfolgreich durchgeführt (**OWNER_CONFIRMED**, PUB-01). Die hier dargestellten zusätzlichen Arbeitsproben und ihre Erläuterungen wurden von Codex aus den Quellen für das Portfolio ausgearbeitet; ihre Ausführung ist **PLANNED** (PUB-14). Einzelne historische Geräteläufe sind weiterhin abzugleichen. [Herkunft und Autorschaft](AUTHORSHIP.md) · [Nachweisregister](EVIDENCE_REGISTER.md) · [Grenzen](LIMITATIONS.md)
 
 ## Technischer Lösungsweg
 
@@ -40,7 +40,7 @@ Die [Kompetenzübersicht](COMPETENCIES.md) ordnet diesen Fragen sechs Fachgebiet
 
 ## Persönliche Praxis und Entwicklung
 
-Der Projektverantwortliche bestätigt praktische Erfahrung mit der vollständigen erfolgreichen Durchführung der SENTINEL-Prüfprotokolle. Diese Bestätigung bleibt als eigene Aussage sichtbar. Aus ihr werden keine einzelnen selbst beobachteten Fehler, konkreten Geräteumbauten oder zeitlich datierten Lernerlebnisse abgeleitet.
+Der Projektverantwortliche bestätigt den vollständigen Test- und Konfigurationsabschluss sowie die erfolgreiche Inbetriebnahme von SENTINEL. Damit ist der praktische Produktabschluss als OWNER_CONFIRMED dokumentiert (PUB-01). Diese Bestätigung bleibt als eigene Aussage sichtbar. Aus ihr werden keine einzelnen selbst beobachteten Fehler, konkreten Geräteumbauten oder zeitlich datierten Lernerlebnisse abgeleitet.
 
 Die Projektunterlagen verbinden mobile Sicherheit mit Qualitätsarbeit. Das gibt einer persönlichen Rückschau einen greifbaren Rahmen: Wie wurde aus einer technischen Anforderung ein Prüfschritt? Welche Entscheidung erwies sich als wichtig? Welche Abweichung führte zu einer Überarbeitung? Die Antworten darauf sollten aus der eigenen Erfahrung des Projektverantwortlichen kommen. Die aktuelle Portfolio-Aufbereitung stellt die fachlichen Anknüpfungspunkte dafür bereit.
 

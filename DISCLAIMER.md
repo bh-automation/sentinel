@@ -2,7 +2,7 @@
 
 SENTINEL zeigt die strukturierte Bearbeitung eines privaten technischen Lernprojekts. Es ist keine unabhängige Auditierung, Zertifizierung oder Garantie für Sicherheit, Anonymität oder Verfügbarkeit.
 
-Die vollständige Durchführung und der Erfolg der ursprünglichen Prüfprotokolle sind vom Projektverantwortlichen bestätigt (**OWNER_CONFIRMED**). Eine redaktionelle Prüfung dieser Aussage ist kein unabhängiger Wiederholungstest. Herstellerdokumentation beschreibt Produktfunktionen; sie beweist keine konkrete Installation oder Einstellung.
+Vollständige Tests und Konfiguration sowie die erfolgreiche Inbetriebnahme von SENTINEL einschließlich der ursprünglichen Prüfprotokolle sind vom Projektverantwortlichen bestätigt (**OWNER_CONFIRMED**). Eine redaktionelle Prüfung dieser Aussage ist kein unabhängiger Wiederholungstest. Herstellerdokumentation beschreibt Produktfunktionen; sie beweist keine konkrete Installation oder Einstellung.
 
 Die Kennzeichnungen gelten immer für die unmittelbar bezeichnete Aussage:
 

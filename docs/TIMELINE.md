@@ -9,7 +9,7 @@
 | August 2026 | Im gesichteten Handbuch dokumentierter Stand. | **PARTIAL**, PUB-02: Inhaltsdatum; kein belegter Projektstart, Abschluss oder Testtermin. |
 | August 2026 | Inhaltsstand auch in Handbuch-Titelseite und QM-Unterlagen des zusätzlich geprüften Pakets angegeben. | **VERIFIED** als Quelleninhalt, PUB-09/PUB-10; kein taggenauer Arbeitsschritt. |
 | Ohne Datumsangabe | Änderungsnotizen nennen v1–v8. | **PARTIAL**, PUB-12: dokumentierte Bezeichnungen; Reihenfolge und konkrete Umsetzung nicht als ausgeführte Geräteänderungen verifiziert. |
-| Zeitpunkt offen | Durchführung und Erfolg der SENTINEL-Prüfprotokolle. | **OWNER_CONFIRMED**, PUB-01: am 15.10.2026 bestätigt; ursprünglicher Ausführungszeitpunkt und Einzelergebnisse offen. |
+| Zeitpunkt offen | Vollständige Tests, abgeschlossene Konfiguration und erfolgreiche Inbetriebnahme von SENTINEL. | **OWNER_CONFIRMED**, PUB-01: am 15.10.2026 bestätigt; ursprünglicher Ausführungs-/Inbetriebnahmezeitpunkt und Einzelwerte nicht zugeordnet. |
 | 15.10.2026 | Auftrag zur isolierten Portfolio-Aufbereitung; Sichtung des verfügbaren Dokumentbestands. | Datum dieser Aufbereitung; keine nachträgliche Datierung ursprünglicher Projektarbeit. |
 | 15.10.2026 | Ergänzung des lokalen Kandidaten um das neu bereitgestellte Paket und dessen QM-Struktur. | **VERIFIED** für das zusätzliche Inventar, PUB-09; frühere Fassung bleibt als RC1 getrennt erhalten. |
 | Nach Nachweisabgleich | Ergänzung konkreter Testereignisse und Freigabeentscheidung. | **PLANNED**; keine zugesagte Veröffentlichung. |
