@@ -32,4 +32,4 @@ Davon getrennt sind QA-Ergebnisse **PASS / HOLD / FAIL** und Phasenergebnisse **
 
 ## Freigabestand
 
-**HOLD.** Für eine belegte Veröffentlichung müssen insbesondere PUB-03 und die Zuordnung der tatsächlichen Konfiguration geklärt werden. Nachweise zunächst privat prüfen, dann nur bereinigte und freigegebene Aussagen übernehmen. Ein unabhängiges Audit wird nicht behauptet.
+**Veröffentlichung ausdrücklich autorisiert.** Die Freigabe betrifft die datensparsame Portfolio-Darstellung mit den hier ausgewiesenen Aussagegrenzen. PUB-03 und konkrete Konfigurationswerte bleiben im Einzelabgleich OPEN; der vollständige Produktabschluss bleibt OWNER_CONFIRMED. Private Originale werden nicht veröffentlicht. Freigabe und tatsächliche Online-Veröffentlichung sind getrennt zu prüfen; ein unabhängiges Audit wird nicht behauptet.

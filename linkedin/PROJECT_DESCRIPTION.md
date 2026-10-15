@@ -2,7 +2,7 @@
 
 **Titel:** SENTINEL — Mobile Sicherheit, Prüfplanung und Qualitätsarbeit
 
-**Status:** Lokaler Entwurf; Veröffentlichung HOLD.
+**Status:** Freigegebene Formulierung; Online-Vollzug separat zu verifizieren.
 
 **Beschreibung:**
 
@@ -14,4 +14,4 @@ SENTINEL ist nach Bestätigung des Projektverantwortlichen vollständig getestet
 
 **Thematische Schwerpunkte:** Industrial Engineering, Systemverständnis, Prüfplanung, Qualitätsmanagement, Berechtigungen, technische Dokumentation.
 
-**Link:** Nach gesonderter Veröffentlichungsfreigabe und Prüfung des tatsächlich bestehenden Repositorys ergänzen.
+**Link:** Nach Prüfung des tatsächlich bestehenden Repositorys ergänzen; die Veröffentlichungsfreigabe liegt vor.

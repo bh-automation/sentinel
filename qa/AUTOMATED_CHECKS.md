@@ -1,10 +1,12 @@
 # Automatisierte Prüfungen und Werkzeuggrenzen
 
-Prüfdatum: 2026-10-15, Kandidat RC5. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit. Der Prüfumfang umfasst jetzt zwölf Dateichecks einschließlich lokaler Sprungmarken. Unveränderte Secret-/Pfad-/SVG-Prüflogik und deren vier Negativkontrollen stammen aus RC1; für die neue Sprungmarkenprüfung gibt es einen eigenen positiven und negativen Kontrolllauf.
+Prüfdatum: 2026-10-15, Veröffentlichungsfassung nach RC5. Geltungsbereich: lokale Portfolio-Dateien. Diese Prüfungen sind kein Sicherheitstest des Smartphones und kein unabhängiges Audit. Der Prüfumfang umfasst jetzt zwölf Dateichecks einschließlich lokaler Sprungmarken. Unveränderte Secret-/Pfad-/SVG-Prüflogik und deren vier Negativkontrollen stammen aus RC1; für die neue Sprungmarkenprüfung gibt es einen eigenen positiven und negativen Kontrolllauf.
 
 RC4 aktualisiert die ausdrückliche Eigentümerbestätigung zum Test- und Konfigurationsabschluss und zur erfolgreichen Inbetriebnahme. Die zwölf Dateichecks werden für diesen Textstand erneut ausgeführt; Negativkontrollen und unveränderte Sichtbefunde aus RC1–RC3 werden übernommen.
 
 RC5 korrigiert vier SVG-/Mermaid-Paare zum bestätigten fertigen Produktstatus. Alle sechs SVGs wurden erneut als XML geprüft; vier geänderte Grafiken bei 390/1280 Pixel angesehen. Zwölf Dateichecks und Build werden erneut ausgeführt. Unveränderte Negativkontrollen und die übrigen Sichtbefunde werden übernommen.
+
+Für die autorisierte Veröffentlichungsfassung werden die zwölf Dateichecks und der reproduzierbare Build erneut ausgeführt. Die geänderte Timeline und der Testfluss werden bei 390/1280 Pixel geprüft; übrige Sichtbefunde werden übernommen. Der vollständige erreichbare Git-Verlauf wird zusätzlich privat mit dokumentierten Heuristiken geprüft. Kein Online-Erfolg wird daraus abgeleitet.
 
 ## Reproduktion
 
@@ -55,4 +57,4 @@ Historische Originalbilder und PDF-Dateien werden nicht veröffentlicht. In RC2 
 - **Externe Links:** Die drei technischen Primärquellen wurden für die fachliche Prüfung geöffnet. Ein automatischer HTTP-Statuslauf für alle zukünftigen Veröffentlichungsziele ist nicht erfolgt.
 - **Original-Gerätetests: OPEN.** Keine erneute praktische Durchführung durch diese Portfolio-Aufbereitung.
 
-Die [Release-Checkliste](RELEASE_CHECKLIST.md) bleibt unabhängig vom maschinellen Ergebnis gesperrt, solange zwingende Nachweise oder Freigaben fehlen.
+Die [Release-Checkliste](RELEASE_CHECKLIST.md) trennt die inzwischen erteilte Veröffentlichungsfreigabe von offenen Detailnachweisen und der Verifikation des externen Vollzugs. Ein grüner Dateicheck hebt keine technische Zugriffssperre auf.

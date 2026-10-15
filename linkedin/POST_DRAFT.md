@@ -1,6 +1,6 @@
 # LinkedIn-Beitragsentwurf
 
-**Lokaler Entwurf · Veröffentlichung HOLD.**
+**Zur Veröffentlichung freigegebener Beitragstext · Online-Vollzug separat zu verifizieren.**
 
 ---
 
@@ -24,4 +24,4 @@ Ich freue mich auf den fachlichen Austausch über diese Verbindung von Technik u
 
 ---
 
-Vor Verwendung persönliche Formulierungen durchsehen und nur nach gesonderter Freigabe einen tatsächlich existierenden Repository-Link ergänzen. Die Grenzen und die Herkunft der Arbeitsproben werden im Portfolio nachvollziehbar beschrieben.
+Die ausdrückliche Veröffentlichungsfreigabe liegt vor. Vor dem Posten bestehende Beiträge prüfen und den tatsächlich verifizierten Repository-Link ergänzen. Die Grenzen und die Herkunft der Arbeitsproben werden im Portfolio nachvollziehbar beschrieben.

@@ -10,8 +10,8 @@ Originalprotokolle, unbearbeitete Screenshots, Zugangsmittel und private Arbeits
 
 ## Fehler melden
 
-Für diesen lokalen Kandidaten ist noch kein öffentlicher Meldekanal eingerichtet. Keine sensiblen Details in öffentliche Issues oder Kommentare schreiben. Vor einer Veröffentlichung muss der Projektverantwortliche einen geeigneten privaten Kanal festlegen. Diese Dokumentation verspricht keine Reaktionszeit und betreibt kein Bug-Bounty-Programm.
+Ein privater Sicherheitsmeldekanal ist bislang nicht eingerichtet. Keine sensiblen Details in öffentliche Issues oder Kommentare schreiben. Ein geeigneter privater Kanal bleibt als offener Punkt dokumentiert; seine Einrichtung wird nicht behauptet. Diese Dokumentation verspricht keine Reaktionszeit und betreibt kein Bug-Bounty-Programm.
 
 ## Änderungen und Freigabe
 
-Dokumentationsänderungen bleiben bis zur ausdrücklichen Freigabe lokal. Eine Veröffentlichung benötigt eine erneute Prüfung des konkreten Dateistands. Jede Änderung an Sicherheitseinstellungen würde ein eigenes, autorisiertes Vorhaben mit passenden Retests darstellen. In dieser Portfolio-Arbeit werden keine Geräte- oder Kontoeinstellungen verändert.
+Der Projektverantwortliche hat die öffentliche SENTINEL-Veröffentlichung, die Ergänzung seines GitHub-Profils und den vorbereiteten LinkedIn-Beitrag ausdrücklich autorisiert. Vor dem externen Vollzug werden der konkrete Dateistand, das Zielkonto und vorhandene Veröffentlichungen geprüft. Jede Änderung an Sicherheitseinstellungen würde ein eigenes, autorisiertes Vorhaben mit passenden Retests darstellen. In dieser Portfolio-Arbeit werden keine Geräte- oder Kontoeinstellungen verändert.

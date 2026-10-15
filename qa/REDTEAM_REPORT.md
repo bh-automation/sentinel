@@ -2,6 +2,14 @@
 
 Stand: 2026-10-15, **RC5 mit gezielter Grafikkorrektur**. Genau **50 unterschiedliche Prüfpunkte**, jeweils zehn zu Technik, Datenschutz, Nachweisen, Verständlichkeit und Präsentation. Dies ist eine agenteninterne redaktionelle Gegenprüfung des lokalen Portfolios, kein unabhängiges Audit und kein Gerätetest.
 
+## Aktuelle Veröffentlichungsfreigabe nach RC5
+
+Der Projektverantwortliche hat die öffentliche Veröffentlichung des SENTINEL-Repositorys, die SENTINEL-Ergänzung seines GitHub-Profils und einen LinkedIn-Beitrag ausdrücklich autorisiert. Frühere Hinweise auf fehlende Zustimmung sind damit historisch. Die nachfolgenden 50 Prüfpunkte bleiben als datierter RC1–RC5-Prüfstand erhalten; insbesondere werden die sieben offenen Detailfragen nicht zu PASS umgebucht.
+
+Gezielt nachgeprüft werden die geänderten Freigabetexte und die zwei betroffenen Diagramme (Timeline und Testfluss). Die unabhängige Agentenrolle hat veraltete Freigabehinweise identifiziert; der Orchestrator korrigiert sie und prüft den resultierenden Dateistand erneut. Ein separater privater Historiencheck erfasst erreichbare Commits, Dateinamen, Blob-Inhalte und Commit-Metadaten mit begrenzten Heuristiken. Er ist kein vollständiger Geheimnis- oder Arbeitgeberdatennachweis.
+
+Der technische Online-Vollzug ist noch nicht verifiziert. Die Browser-Zugriffsprüfung verweigert das Lesen beider Zielseiten. Ohne zulässigen Zugang werden weder externe Duplikatprüfung noch Veröffentlichung behauptet. Diese technische Sperre ist kein unfertiger Produktzustand und keine fehlende inhaltliche Freigabe.
+
 ## Ergänzung RC5
 
 Vier Grafiken und ihre Mermaid-Quellen wurden an den ausdrücklich bestätigten Produktabschluss angepasst. Die früheren globalen Aussagen „tatsächliche Konfiguration offen“ und „praktische Ausführung offen“ sind entfernt. Vollständiger Abschluss, Konfiguration, Tests, Funktion und erfolgreiche Inbetriebnahme stehen unter OWNER_CONFIRMED. Offene Detailbelege bleiben separat; weder Einzeldaten noch eine unabhängige Zertifizierung werden ergänzt.
@@ -107,4 +115,4 @@ Drei ausgewählte historische PDFs mit insgesamt 18 Seiten wurden privat vollst�
 
 Der Bericht enthält genau 50 IDs von T01 bis T50. Der RC5-Stand umfasst **43 PASS, 7 HOLD, 0 FAIL**. Ein PASS-Anteil ist keine Sicherheits- oder Kompetenzbewertung. Der lokale automatisierte Lauf für 40 Dateien ergab **12 PASS, 0 FAIL**. Neue Fälle wurden inhaltlich geprüft und gezielt präzisiert, nicht praktisch ausgeführt.
 
-Der endgültige Export muss diesen letzten Berichtsstand einschließen; Manifest und Archivvergleich im separaten RC5-Freigabepaket dokumentieren den tatsächlichen Abschluss (T20/T50). Fachlich offen bleiben konkrete Konfiguration (T10), Meldekanal (T19), einzelne historische Geräte-Laufprotokolle (T22), Gerätefotos (T24), Implementierungshistorie (T30), GitHub-/Mermaid-Rendering (T45) und restliche historische Bild-/PDF-Prüfung (T49). Die bestätigte erfolgreiche ursprüngliche Praxis bleibt davon unberührt. T10, T22 und T24 sind offene Nachweisabgleiche mit hoher Priorität, keine Befunde fehlgeschlagener Gerätetests. Externe Veröffentlichung bleibt gesondert freigabepflichtig.
+Der endgültige Export muss diesen letzten Berichtsstand einschließen; Manifest und Archivvergleich im separaten RC5-Freigabepaket dokumentieren den tatsächlichen Abschluss (T20/T50). Fachlich offen bleiben konkrete Konfiguration (T10), Meldekanal (T19), einzelne historische Geräte-Laufprotokolle (T22), Gerätefotos (T24), Implementierungshistorie (T30), GitHub-/Mermaid-Rendering (T45) und restliche historische Bild-/PDF-Prüfung (T49). Die bestätigte erfolgreiche ursprüngliche Praxis bleibt davon unberührt. T10, T22 und T24 sind offene Nachweisabgleiche mit hoher Priorität, keine Befunde fehlgeschlagener Gerätetests. Die inzwischen erteilte externe Veröffentlichungsfreigabe ist im aktuellen Nachtrag dokumentiert; die historische fachliche Bewertung bleibt erhalten.

@@ -1,8 +1,10 @@
 # Roadmap
 
+SENTINEL ist als vollständig abgeschlossenes und funktionales Produkt OWNER_CONFIRMED. Die folgenden Nachweis- und Darstellungsarbeiten vertiefen das Portfolio; sie sind keine zusätzlichen pauschalen Freigabevoraussetzungen für die ausdrücklich autorisierte Fassung mit ihren ausgewiesenen Aussagegrenzen. Technischer Zugang und Duplikatprüfung sind vor dem externen Vollzug erforderlich.
+
 [Zur Übersicht](../README.md)
 
-Alle Punkte dieser Roadmap sind **PLANNED**. Die Reihenfolge beschreibt Abhängigkeiten; sie enthält keine erfundenen Termine oder Leistungszusagen.
+Schritte 1–6 sind **PLANNED** für die ergänzende Nachweisvertiefung. Die lokale Portfolio-Aufbereitung und ausdrückliche Veröffentlichungsfreigabe aus Schritt 7 liegen vor; der externe Vollzug wartet auf zulässigen Zugang und Duplikatprüfung. Die Reihenfolge beschreibt fachliche Zusammenhänge und keine zwingende Veröffentlichungssperre; sie enthält keine erfundenen Termine oder Leistungszusagen.
 
 | Schritt | Konkretes Ergebnis | Abschlusskriterium |
 |---|---|---|
@@ -14,4 +16,4 @@ Alle Punkte dieser Roadmap sind **PLANNED**. Die Reihenfolge beschreibt Abhängi
 | 6. Persönliche Rückschau ergänzen | Konkrete Entscheidungen, Lernmomente und technische Weiterentwicklung. | Aussagen stammen vom Projektverantwortlichen und widersprechen nicht der belegten Historie. |
 | 7. Freigabekandidat abschließen | Geprüfte öffentliche Ableitungen, aktualisierte Visuals und freigegebene Texte. | Nachweis-, Datenschutz- und Präsentationsprüfung abgeschlossen; externe Veröffentlichung gesondert ausdrücklich genehmigt. |
 
-Der aktuelle Veröffentlichungsstatus ist **HOLD**. Priorität haben die fehlenden ausgefüllten technischen Geräte-Laufprotokolle (PUB-03) und der Abgleich der Ablaufbeschreibungen (PUB-12). Die dokumentierte QM-Struktur ist bereits vorhanden; ihre Anwendung benötigt konkrete Nachweise.
+Die Veröffentlichung des Portfolios ist ausdrücklich autorisiert; der tatsächliche externe Vollzug wird separat verifiziert. Priorität haben die fehlenden ausgefüllten technischen Geräte-Laufprotokolle (PUB-03) und der Abgleich der Ablaufbeschreibungen (PUB-12). Die dokumentierte QM-Struktur ist bereits vorhanden; ihre Anwendung benötigt konkrete Nachweise.

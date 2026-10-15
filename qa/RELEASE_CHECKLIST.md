@@ -1,6 +1,6 @@
 # Release-Checkliste
 
-Stand: 2026-10-15, RC5. **Gesamtstatus HOLD.** Diese Checkliste ist kein Veröffentlichungsauftrag.
+Stand: 2026-10-15, Veröffentlichungsfassung nach RC5. **Veröffentlichung autorisiert; technischer Vollzug noch nicht verifiziert.** Die direkte Nutzerfreigabe umfasst GitHub-Repository, SENTINEL-Profilergänzung und einen LinkedIn-Beitrag. Offene Detailnachweise bleiben unverändert gekennzeichnet.
 
 ## Nachweise und Datenschutz
 
@@ -29,9 +29,13 @@ Automatisierte Ergebnisse und verbleibende Werkzeuggrenzen stehen im [QA-Bericht
 
 ## Externes Freigabegate
 
-- [ ] Exakte Dateien und Nachweise zur Veröffentlichung vom Eigentümer freigegeben.
-- [ ] Zielprofil, Repository-Name und Sichtbarkeit bestätigt.
-- [ ] Repository-Veröffentlichung separat ausdrücklich autorisiert.
-- [ ] LinkedIn-Beitrag separat ausdrücklich autorisiert.
+- [x] Geprüfte SENTINEL-Portfolio-Inhalte mit ihren ausgewiesenen Aussagegrenzen zur Veröffentlichung freigegeben; private Originale ausgeschlossen.
+- [x] GitHub-Ziel bh-automation/sentinel, öffentliche Sichtbarkeit und SENTINEL-Profilergänzung bestätigt.
+- [x] Repository-Erstellung und erforderlicher Git-Push ausdrücklich autorisiert.
+- [x] Ein vorbereiteter SENTINEL-Beitrag im persönlichen LinkedIn-Profil ausdrücklich autorisiert.
 
-Bis dahin: kein Push, keine Repository-Erstellung beim Anbieter, keine Profiländerung, keine externe Nachricht und kein Beitrag. Die spätere Freigabe muss den konkreten geprüften Dateistand benennen.
+Vor dem Vollzug müssen technische Zugriffsberechtigungen bestehen und vorhandene Ziele auf Duplikate geprüft werden. Bei unbekanntem Ergebnis erst den bestehenden Zustand lesen, niemals blind erneut posten. Die Autorisierung ersetzt keine technische Zugriffsfreigabe.
+
+- [ ] Repository online verifiziert.
+- [ ] SENTINEL-Profilergänzung online verifiziert.
+- [ ] Genau ein LinkedIn-Beitrag mit verifiziertem Repository-Link veröffentlicht.

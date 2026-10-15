@@ -12,6 +12,6 @@
 | Zeitpunkt offen | Vollständige Tests, abgeschlossene Konfiguration und erfolgreiche Inbetriebnahme von SENTINEL. | **OWNER_CONFIRMED**, PUB-01: am 15.10.2026 bestätigt; ursprünglicher Ausführungs-/Inbetriebnahmezeitpunkt und Einzelwerte nicht zugeordnet. |
 | 15.10.2026 | Auftrag zur isolierten Portfolio-Aufbereitung; Sichtung des verfügbaren Dokumentbestands. | Datum dieser Aufbereitung; keine nachträgliche Datierung ursprünglicher Projektarbeit. |
 | 15.10.2026 | Ergänzung des lokalen Kandidaten um das neu bereitgestellte Paket und dessen QM-Struktur. | **VERIFIED** für das zusätzliche Inventar, PUB-09; frühere Fassung bleibt als RC1 getrennt erhalten. |
-| Nach Nachweisabgleich | Ergänzung konkreter Testereignisse und Freigabeentscheidung. | **PLANNED**; keine zugesagte Veröffentlichung. |
+| Nach Nachweisabgleich | Ergänzung konkreter Testereignisse und Freigabeentscheidung. | **PLANNED** für die Ergänzung der Einzelbelege; Portfolio-Veröffentlichung inzwischen ausdrücklich autorisiert, Vollzug separat zu verifizieren. |
 
 Die Reihenfolge der ursprünglichen Implementierungs- und Prüfschritte ist bislang **OPEN**. Die Bestätigung eines erfolgreichen Ablaufs reicht nicht aus, um daraus eine detaillierte historische Timeline abzuleiten. [Nachweisregister](EVIDENCE_REGISTER.md)

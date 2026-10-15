@@ -31,7 +31,7 @@ Die QM-Unterlagen sehen die Fehlerklassen **A/B/C** und einen **Retest** nach er
 
 Die beschriebenen Abnahmekriterien verlangen erfüllte Pflichtpunkte, erfolgreiche Attestation, keine offenen A/B-Mängel und Unterschriften. Für B-Mängel sind Nacharbeit und erneute Prüfung vorgesehen. Eine unabhängige Endkontrolle ist im Verfahren vorgesehen; dies ist kein Nachweis eines tatsächlich durchgeführten unabhängigen Audits.
 
-Für eine veröffentlichbare Ergebnisdarstellung wären Befund, angewandte Fehlerklasse, Korrektur, betroffener Systemstand und tatsächliches Retest-Ergebnis miteinander zu verknüpfen. Die ergänzende [Prüfmethode](TEST_METHOD.md) beschreibt diesen Nachweisrahmen.
+Für eine detaillierte Darstellung einzelner Prüfergebnisse wären Befund, angewandte Fehlerklasse, Korrektur, betroffener Systemstand und tatsächliches Retest-Ergebnis miteinander zu verknüpfen. Die ergänzende [Prüfmethode](TEST_METHOD.md) beschreibt diesen Nachweisrahmen.
 
 ## Druckvorbereitung als eigener Teilprozess
 

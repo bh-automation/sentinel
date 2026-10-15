@@ -2,7 +2,7 @@
 
 [Zur Übersicht](../README.md)
 
-**Veröffentlichungsstatus: HOLD.** Die verfügbare Quellenlage erlaubt eine nachvollziehbare Darstellung des Projekts und seiner Dokumentation. Sie erlaubt derzeit keine detaillierte unabhängige Bestätigung des praktischen Systemverhaltens.
+**Veröffentlichung autorisiert; Nachweisgrenzen bleiben bestehen.** Die verfügbare Quellenlage erlaubt eine nachvollziehbare Darstellung des Projekts und seiner Dokumentation. Sie erlaubt derzeit keine detaillierte unabhängige Bestätigung des praktischen Systemverhaltens.
 
 | Bereich | Aktueller Stand | Konsequenz |
 |---|---|---|
