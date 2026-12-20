@@ -4,7 +4,7 @@
 
 **Titel:** SENTINEL – Mobile Sicherheit, Prüfplanung und Qualitätsarbeit
 
-**Zeitraum:** August 2026 bis Dezember 2026 (Dokumentstand bis Veröffentlichung)
+**Zeitraum:** Beginn trägt der Projektverantwortliche selbst ein (im Repository ist nur der Dokumentstand August 2026 belegt); Veröffentlichung Dezember 2026
 
 **Beschreibung:**
 
