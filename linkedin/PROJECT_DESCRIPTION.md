@@ -2,7 +2,7 @@
 
 **Stand 20.12.2026. Keinem Arbeitgeber zugeordnet.**
 
-**Titel:** SENTINEL – Mobile Sicherheit, Prüfplanung und Qualitätsarbeit
+**Titel:** SENTINEL – Smartphone-Sicherheit mit GrapheneOS, systematisch geprüft
 
 **Portfolio veröffentlicht am 20.12.2026.** Der ursprüngliche Projektbeginn ist im öffentlichen Nachweisregister nicht belegt.
 
