@@ -14,4 +14,4 @@ Sicherheitsrelevante Hinweise bitte vertraulich über **Security → Report a vu
 
 ## Änderungen und Freigabe
 
-Der Projektverantwortliche hat die öffentliche SENTINEL-Veröffentlichung ausdrücklich autorisiert. Änderungen laufen über nachvollziehbare Commits; der automatische Dateicheck läuft bei jedem Push. Jede Änderung an Sicherheitseinstellungen würde ein eigenes, autorisiertes Vorhaben mit passenden Retests darstellen. In dieser Portfolio-Arbeit werden keine Geräte- oder Kontoeinstellungen verändert.
+Der Projektverantwortliche hat die öffentliche SENTINEL-Veröffentlichung ausdrücklich autorisiert. Änderungen laufen über nachvollziehbare Commits; der Dateicheck ist für Pushes auf main, Pull Requests und manuelle Starts eingerichtet. Jede Änderung an Sicherheitseinstellungen würde ein eigenes, autorisiertes Vorhaben mit passenden Retests darstellen. In dieser Portfolio-Arbeit werden keine Geräte- oder Kontoeinstellungen verändert.

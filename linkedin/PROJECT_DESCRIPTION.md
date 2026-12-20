@@ -1,23 +1,15 @@
-# LinkedIn-Projekteintrag — Entwurf
+# LinkedIn-Projekteintrag
 
-**Entwurf vom 20.12.2026. Eintrag im Profil erst nach Freigabe des Projektverantwortlichen. Keinem Arbeitgeber zuordnen.**
+**Stand 20.12.2026. Keinem Arbeitgeber zugeordnet.**
 
 **Titel:** SENTINEL – Mobile Sicherheit, Prüfplanung und Qualitätsarbeit
 
-**Zeitraum:** Beginn trägt der Projektverantwortliche selbst ein (im Repository ist nur der Dokumentstand August 2026 belegt); Veröffentlichung Dezember 2026
+**Zeitraum:** Juli 2026 bis Dezember 2026 (Beginn nach den ältesten datierten Projektunterlagen)
 
 **Beschreibung:**
 
-Privates Engineering-Projekt zu mobiler Sicherheit mit GrapheneOS, Mullvad und Proton. Ich übersetze Sicherheitsanforderungen in Arbeitsanweisungen, Prüfdesigns und dokumentierte Freigabeentscheidungen, so wie Prüfplanung in der Instandhaltung funktioniert.
+In meinem privaten Projekt SENTINEL übertrage ich Prüfplanung aus der Instandhaltung auf mobile Sicherheit mit GrapheneOS, Mullvad und Proton Mail. Die Prüfungen zu VPN/DNS und App-Berechtigungen habe ich auf mehreren Geräten durchgeführt (eigene Bestätigung). Eine Fallaufgabe zeigt, wann ein Fehler die Freigabe verhindert. Für den USB-C-Ladetest vom 20.12.2026 sind Soll und Ist zusammengefasst. Das Register kennzeichnet Kernaussagen als geprüft, von mir bestätigt, teilweise belegt, geplant oder offen.
 
-- QM-System mit Prüfanweisung, Sicht- und Funktionsprüfung, Fehlerklassen A/B/C, Retest und Übergabe
-- Drei Arbeitsproben: VPN-/DNS-Prüfdesign, Profil- und Berechtigungsmatrix, Abweichungsentscheidung mit Wiederfreigabe
-- Bedrohungsmodell, Architekturentscheidungen und ein Nachweisregister, das jede Aussage als geprüft, bestätigt, geplant oder offen kennzeichnet
-- Eigener Gerätetest mit Soll/Ist (USB-C-Port in der Stufe „Off“, 20.12.2026); alle beschriebenen Prüfungen auf mehreren Geräten durchgeführt und von mir bestätigt
-- Automatischer Dateicheck bei jeder Änderung
-
-Die Portfolio-Aufbereitung entstand mit KI-Unterstützung (Codex, Claude); Herkunft und Grenzen sind im Repository beschrieben.
-
-**Kenntnisse (projektbezogen):** Prüfplanung, Qualitätsmanagement, Technische Dokumentation, IT-Sicherheit, GitHub
+Die Portfolio-Aufbereitung entstand mit KI-Unterstützung (Codex, Claude). Keine unabhängige Prüfung; Gerätedetails bleiben privat.
 
 **Link:** https://github.com/bh-automation/sentinel

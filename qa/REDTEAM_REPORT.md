@@ -18,6 +18,8 @@ Alle sechs SVGs wurden erneut als XML gelesen; die vier geänderten Grafiken wur
 
 ## Ergänzung RC4
 
+Historischer Prüfstand. Für die spätere Durchführung der Arbeitsproben 1 und 2 gilt PUB-17.
+
 Der Projektverantwortliche bestätigt nun ausdrücklich: SENTINEL ist vollständig getestet und konfiguriert sowie erfolgreich in Betrieb genommen. PUB-01 und die betroffenen Texte wurden gegen diese Aussage abgeglichen. T21 wurde gezielt nachgeprüft: Gesamtabschluss OWNER_CONFIRMED; keine neuen Versionswerte, Inbetriebnahmedaten oder unabhängigen Prüfungen abgeleitet. Die neuen Zusatzfälle PUB-14 bleiben PLANNED. T10/T22 betreffen weiterhin den Einzelbelegabgleich, nicht die Frage, ob der Produktabschluss vom Eigentümer bestätigt ist.
 
 Die übrigen Inhalts- und Sichtbefunde werden im nachfolgend dokumentierten RC1–RC3-Umfang übernommen. Für RC4 werden die zwölf Dateichecks, der Git-Diff, der reproduzierbare Build und der neue Archivabgleich ausgeführt; keine neue Geräte-, PDF-, Hersteller- oder grafische Sichtprüfung behauptet.

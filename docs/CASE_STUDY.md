@@ -8,7 +8,7 @@ Eine mobile Sicherheitsumgebung umfasst mehrere Ebenen: das Gerät mit seinen Ap
 
 SENTINEL verbindet diese technischen Fragen mit einem dokumentierten Qualitätssystem. Das Ergebnis ist ein Arbeitsansatz, der Anforderungen, Ausführungsvorgaben, Prüfung, Abweichungen und Übergabe zusammen betrachtet.
 
-**Einordnung:** SENTINEL wurde nach Bestätigung des Projektverantwortlichen vollständig getestet und konfiguriert sowie erfolgreich in Betrieb genommen; die ursprünglichen Prüfprotokolle wurden erfolgreich durchgeführt (**OWNER_CONFIRMED**, PUB-01). Die hier dargestellten zusätzlichen Arbeitsproben und ihre Erläuterungen wurden von Codex aus den Quellen für das Portfolio ausgearbeitet; ihre Ausführung ist **PLANNED** (PUB-14). Einzelne historische Geräteläufe sind weiterhin abzugleichen. [Herkunft und Autorschaft](AUTHORSHIP.md) · [Nachweisregister](EVIDENCE_REGISTER.md) · [Grenzen](LIMITATIONS.md)
+**Einordnung:** SENTINEL wurde nach Bestätigung des Projektverantwortlichen vollständig getestet und konfiguriert sowie erfolgreich in Betrieb genommen; die ursprünglichen Prüfprotokolle wurden erfolgreich durchgeführt (**OWNER_CONFIRMED**, PUB-01). Codex hat die Arbeitsproben für das Portfolio ausgearbeitet. Der Projektverantwortliche bestätigt die praktische Durchführung der Prüfdesigns 1 und 2 auf mehreren Geräten mit dem erwarteten Ergebnis (**OWNER_CONFIRMED**, PUB-17). Arbeitsprobe 3 zeigt hypothetische Freigabeentscheidungen. Einzelne historische Geräteläufe sind weiterhin abzugleichen. [Herkunft und Autorschaft](AUTHORSHIP.md) · [Nachweisregister](EVIDENCE_REGISTER.md) · [Grenzen](LIMITATIONS.md)
 
 ## Technischer Lösungsweg
 

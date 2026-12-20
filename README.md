@@ -2,20 +2,20 @@
 
 **Mobile Sicherheit verstehen, systematisch prüfen und nachvollziehbar übergeben.**
 
-SENTINEL verbindet GrapheneOS, Mullvad und Proton mit Industrial Engineering: Aus technischen Anforderungen werden Arbeitsanweisungen, Prüfentscheidungen und ein dokumentierter Umgang mit Abweichungen. Das Projekt zeigt Wissen über Systemgrenzen, Berechtigungen und Qualitätsplanung — und macht dieses Wissen an konkreten Arbeitsproben besprechbar.
+Woran erkennt man, ob eine Sicherheitseinstellung am Smartphone so wirkt wie gedacht? SENTINEL überträgt Prüfplanung aus der industriellen Instandhaltung auf mobile Sicherheit mit GrapheneOS, Mullvad und Proton: Aus Anforderungen werden Arbeitsanweisungen, Prüfdesigns und ein dokumentierter Umgang mit Abweichungen.
 
 [![check](https://github.com/bh-automation/sentinel/actions/workflows/check.yml/badge.svg)](https://github.com/bh-automation/sentinel/actions/workflows/check.yml) · Texte und Grafiken [CC BY 4.0](LICENSE) · Skripte [MIT](LICENSE-CODE)
 
-> **In English:** SENTINEL is a personal engineering project on mobile security (GrapheneOS, Mullvad, Proton). It turns security requirements into work instructions, test designs and documented accept/reject decisions, the way inspection planning works in industrial maintenance. Every claim in this repository carries an evidence status. The documentation is written in German.
+> **In English:** SENTINEL is a personal engineering project on mobile security (GrapheneOS, Mullvad, Proton). It turns security requirements into work instructions, test designs and documented accept/reject decisions, the way inspection planning works in industrial maintenance. An evidence register records how well the key claims are supported. The documentation is written in German.
 
 ## Stand der Nachweise
 
 | Aussage | Status | Nachweis |
 |---|---|---|
 | Projekt abgeschlossen, konfiguriert, getestet und in Betrieb | **OWNER_CONFIRMED** | Bestätigung des Projektverantwortlichen, PUB-01 |
-| USB-C-Port in der Stufe „Off“: kein Laden bei laufendem System, Laden nur ausgeschaltet | **VERIFIED** | Eigentest vom 20.12.2026 mit Soll/Ist, PUB-16 |
+| USB-C-Port „Off“: Im Eigentest lud das Gerät bei laufendem GrapheneOS am Kabel nicht und ausgeschaltet lud es. Eine Datenverbindung zum PC wurde nicht geprüft. | **VERIFIED** | Eigentest vom 20.12.2026, erwartet und beobachtet, PUB-16 |
 | QM-System mit Prüfanweisung, Fehlerklassen A/B/C, Retest und Übergabe | **VERIFIED** als Dokumentbestand | PUB-10 |
-| Beschriebene Prüfungen auf mehreren Geräten durchgeführt, einschließlich der Prüfdesigns der Arbeitsproben | **OWNER_CONFIRMED** | Bestätigung vom 20.12.2026, PUB-17 |
+| Prüfdesigns 1 (VPN/DNS) und 2 (Berechtigungen) auf mehreren Geräten durchgeführt; Arbeitsprobe 3 ist eine Fallaufgabe mit hypothetischen Befunden | **OWNER_CONFIRMED** | Bestätigung vom 20.12.2026, PUB-17 |
 | Ursprüngliche Geräteläufe einzeln zugeordnet | **OPEN** | PUB-03 |
 
 Gerätemodell, Versionsstände und Kennungen bleiben bewusst privat. [Alle Nachweise](docs/EVIDENCE_REGISTER.md) · [Herkunft und KI-Anteil](docs/AUTHORSHIP.md) · [Grenzen](docs/LIMITATIONS.md)
