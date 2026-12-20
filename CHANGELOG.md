@@ -2,6 +2,10 @@
 
 Änderungen an der öffentlichen Portfolio-Fassung. Daten beziehen sich auf die Aufbereitung, nicht auf die ursprüngliche Projektarbeit.
 
+## 1.3.2 — 2026-12-20
+
+- LinkedIn-Beitrag auf Wunsch des Projektverantwortlichen neu gefasst: Entwicklungsprojekt, Fehlersuche aus der Instandhaltung, GrapheneOS; ohne gesonderten Hinweisblock.
+
 ## 1.3.1 — 2026-12-20
 
 - Unabhängiges Audit abgeschlossen (drei Runden, Ergebnis siehe qa/INDEPENDENT_AUDIT.md). Changelog-Zuordnung und Beschreibung des Statuschecks präzisiert. Profil-Block und LinkedIn-Beitrag veröffentlicht.
