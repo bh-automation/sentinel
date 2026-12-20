@@ -1,6 +1,6 @@
 # Release-Checkliste
 
-Stand: 2026-12-20, Version 1.0.0. **Repository veröffentlicht und online geprüft; Profilergänzung und LinkedIn-Beitrag stehen noch aus.** Die direkte Nutzerfreigabe umfasst GitHub-Repository, SENTINEL-Profilergänzung und einen LinkedIn-Beitrag. Offene Detailnachweise bleiben unverändert gekennzeichnet.
+Stand: 2026-12-20, Version 1.0.0. **Repository, Profilergänzung und LinkedIn-Beitrag veröffentlicht und online geprüft.** Die direkte Nutzerfreigabe umfasst GitHub-Repository, SENTINEL-Profilergänzung und einen LinkedIn-Beitrag. Offene Detailnachweise bleiben unverändert gekennzeichnet.
 
 ## Nachweise und Datenschutz
 
@@ -37,5 +37,5 @@ Automatisierte Ergebnisse und verbleibende Werkzeuggrenzen stehen im [QA-Bericht
 Vor dem Vollzug müssen technische Zugriffsberechtigungen bestehen und vorhandene Ziele auf Duplikate geprüft werden. Bei unbekanntem Ergebnis erst den bestehenden Zustand lesen, niemals blind erneut posten. Die Autorisierung ersetzt keine technische Zugriffsfreigabe.
 
 - [x] Repository online verifiziert (2026-12-20): öffentlich, Remote-Stand gleich lokalem Stand, automatischer Dateicheck im ersten Lauf bestanden.
-- [ ] SENTINEL-Profilergänzung online verifiziert.
-- [ ] Genau ein LinkedIn-Beitrag mit verifiziertem Repository-Link veröffentlicht.
+- [x] SENTINEL-Profilergänzung online verifiziert (2026-12-20).
+- [x] Genau ein LinkedIn-Beitrag mit verifiziertem Repository-Link veröffentlicht (2026-12-20) und in der Aktivitätenliste nachgelesen.

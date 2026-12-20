@@ -2,14 +2,19 @@
 
 Änderungen an der öffentlichen Portfolio-Fassung. Daten beziehen sich auf die Aufbereitung, nicht auf die ursprüngliche Projektarbeit.
 
+## 1.3.1 — 2026-12-20
+
+- Unabhängiges Audit abgeschlossen (drei Runden, Ergebnis siehe qa/INDEPENDENT_AUDIT.md). Changelog-Zuordnung und Beschreibung des Statuschecks präzisiert. Profil-Block und LinkedIn-Beitrag veröffentlicht.
+
 ## 1.3.0 — 2026-12-20
 
 - Zweite Auditrunde eingearbeitet: unbelegten Projektbeginn aus dem LinkedIn-Projekteintrag entfernt, Herkunft der Beitragsfassung benannt, englischen Einstieg präzisiert, Beitrag auf den Kundenfall fokussiert.
+- Der Check erkennt zusätzlich die früheren Beschriftungen der Qualitätsmatrix in SVG und Mermaid. Die inhaltliche Prüfung der Arbeitsproben und Grafiken bleibt erforderlich.
 
 ## 1.2.0 — 2026-12-20
 
 - Befunde des unabhängigen Audits vom 20.12.2026 eingearbeitet: USB-Aussage auf die beobachteten Zustände begrenzt, Status der Arbeitsproben in allen Dokumenten und Grafiken vereinheitlicht, Reichweite des Nachweisregisters präzisiert.
-- Der Dateicheck meldet aktuelle Zeilen, in denen PUB-14 und PLANNED gemeinsam vorkommen, sowie das frühere Grafiklabel zu geplanten Prüfdesigns. Eine inhaltliche Prüfung der Arbeitsproben und Grafiken bleibt erforderlich.
+- Der Dateicheck meldet aktuelle Zeilen, in denen PUB-14 und PLANNED gemeinsam vorkommen.
 
 ## 1.1.0 — 2026-12-20
 
