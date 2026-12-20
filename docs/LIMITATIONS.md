@@ -14,7 +14,7 @@
 | Arbeitsanweisungen und Änderungsnotizen | **PARTIAL**, PUB-12. | Widersprüche benötigen Abgleich; v1–v8 sind ohne Datum genannt und belegen keine ausgeführten Geräteänderungen. |
 | Historischer Zeitpunkt | **PARTIAL**, PUB-02, ausschließlich für den im Handbuch genannten Stand August 2026. | Kein Schluss auf Projektbeginn, Abschluss oder Testdatum. |
 | Prüfvorlagen | **PARTIAL**, PUB-02, für leere Pre-Delivery- und Deployment-Checklisten. | Vorlagen zeigen eine beabsichtigte Struktur; keine ausgefüllten Laufnachweise. |
-| Ausgefüllte technische Geräte-Laufprotokolle | **OPEN**, PUB-03. | Kein Einzelabgleich konkreter Soll-/Ist-Ergebnisse, Geräteprüfungen oder Fehlerzustände möglich. |
+| Ausgefüllte technische Geräte-Laufprotokolle | **OPEN**, PUB-03, für die ursprünglichen Läufe. Ein neuer Einzelprüfschritt vom 2026-12-20 ist **VERIFIED**, PUB-16. | Für den USB-C-Prüfschritt liegt ein datiertes Soll/Ist vor. Für alle übrigen Einstellungen ist kein Einzelabgleich konkreter Ergebnisse möglich. |
 | Benanntes Starterpaket und vollständiger früherer Auftrags-/Ablaufbestand | **OPEN**, PUB-08. | Das benannte Starterpaket ist nicht zugeordnet. Das neue Paket mit 73 Dateien wurde geprüft; es belegt keine vollständige Übernahme aller früheren Aufträge. |
 | Konfigurationsabschluss und Detailstand | Abschluss **OWNER_CONFIRMED**, PUB-01; einzelne Werte und Versionen **OPEN**. | Das Produkt ist laut Projektverantwortlichem vollständig konfiguriert und erfolgreich in Betrieb. Der Einzelabgleich konkreter Einstellungen und Versionsstände steht aus. |
 | Quantitative Wirkung | **OPEN**. | Keine Sicherheitsquote, Risikoreduktion, Verfügbarkeit oder Zeitersparnis angegeben. |

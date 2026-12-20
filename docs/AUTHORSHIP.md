@@ -6,6 +6,8 @@ Der Projektverantwortliche stellt die historischen SENTINEL-Unterlagen bereit un
 
 Die aktuelle Portfolio-Fassung wurde mit Codex erstellt. Dazu gehören die redaktionelle Strukturierung, die aus Quellen abgeleiteten neuen Arbeitsproben, Kompetenzzuordnung, Diagramme und Node-basierte Prüfskripte. Diese Artefakte werden nicht als persönlich vom Projektverantwortlichen programmierte oder allein verfasste historische Arbeit ausgegeben. Die neuen Prüffalldesigns sind **PLANNED** für eine zusätzliche Ausführung (PUB-14).
 
+Die Ergänzungen vom 20.12.2026 (Nachweis PUB-16, Lizenz, automatischer Dateicheck, englische Zusammenfassung und überarbeitete LinkedIn-Texte) wurden mit Claude ausgearbeitet. Den zugrunde liegenden Gerätetest hat der Projektverantwortliche selbst durchgeführt und das Ergebnis bestätigt. Commits ab diesem Stand tragen seinen Namen, weil er Inhalt und Veröffentlichung verantwortet; die sechs früheren Commits bleiben unverändert als Codex-Aufbereitung erkennbar.
+
 Die Zuordnung von Fachgebieten zu Projektartefakten ist eine redaktionelle Interpretation (**PARTIAL**, PUB-15). Sie macht Themen im Fachgespräch beurteilbar; sie stellt weder eine unabhängige Kompetenzprüfung noch eine Aussage darüber dar, wie der Projektverantwortliche persönlich KI-Werkzeuge verwendet hat.
 
 Quelleninhalt, persönliche Praxisbestätigung und neue redaktionelle Ableitung bleiben getrennt. Konkrete persönliche Entscheidungen und Lernerfahrungen werden nur als solche ergänzt, wenn der Projektverantwortliche sie selbst beschreibt. Die [Nachweismatrix](EVIDENCE_REGISTER.md) ordnet den Aussagen ihren jeweiligen Status zu.

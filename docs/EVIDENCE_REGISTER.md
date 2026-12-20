@@ -1,6 +1,6 @@
 # Öffentliche Nachweismatrix
 
-Stand: 2026-10-15. Diese Matrix beschreibt die Reichweite der Belege. Private Originale, Dateipfade, Gerätekennungen und unbearbeitete Screenshots sind nicht Teil dieses Repositorys. Das vollständige Quelleninventar liegt getrennt im privaten Arbeitsbereich.
+Stand: 2026-12-20. Diese Matrix beschreibt die Reichweite der Belege. Private Originale, Dateipfade, Gerätekennungen und unbearbeitete Screenshots sind nicht Teil dieses Repositorys. Das vollständige Quelleninventar liegt getrennt im privaten Arbeitsbereich.
 
 | ID | Aussage | Quelle / Fundstelle | Status | Reichweite und Grenze |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Stand: 2026-10-15. Diese Matrix beschreibt die Reichweite der Belege. Private Or
 | PUB-13 | Das QM-Handbuch nennt v1.1 und Dokumentstand 2026-08; die gesichtete Zertifikatvorlage ist ausdrücklich intern und unausgefüllt. | Drei ausgewählte Original-PDFs privat textuell und visuell geprüft: QM-Handbuch, Zertifikatvorlage und Siegelgrafik; 18 Seiten gerendert | VERIFIED | Verifiziert ist der Dokumentinhalt. Keine ausgefüllte Gerätefreigabe, keine unabhängige Zertifizierung und kein vollständiger PDF/X-Konformitäts- oder kryptografischer Signaturnachweis. Übrige Originaldruckdateien sind nicht pauschal freigegeben. |
 | PUB-14 | Die neu formulierten Arbeitsproben sollen als konkrete Prüfdesigns beziehungsweise Fallaufgaben praktisch bearbeitet und mit individuellen Ergebnissen ergänzt werden. | [Drei Arbeitsproben](WORK_SAMPLES.md), auf Basis der angegebenen Projektquellen und Dokumentation | PLANNED | Die Aufbereitung ist neu und KI-unterstützt. Sie ist kein historisches Originalprotokoll und kein Nachweis, dass diese genaue neue Aufgabenfassung bereits ausgeführt wurde. Die frühere Gesamtbestätigung PUB-01 bleibt davon getrennt. |
 | PUB-15 | Projektunterlagen erlauben eine fachliche Zuordnung zu Systemverständnis, Prüfplanung, Qualitätsarbeit und technischer Kommunikation. | [Kompetenzübersicht](COMPETENCIES.md) mit konkreten Belegen und Gesprächsfragen | PARTIAL | Redaktionelle Einordnung, keine personenbezogene Kompetenzprüfung oder Einstufung. Individuelle Urheberschaft und praktische Tiefe sind nur im jeweils belegten Umfang darstellbar; [Entstehung](AUTHORSHIP.md). |
+| PUB-16 | Eigentest am 2026-12-20: USB-C-Port auf die strengste Stufe „Off“ konfiguriert. Bei laufendem System wird über das Kabel nicht geladen; im ausgeschalteten Zustand wird geladen; anschließender Neustart ohne angeschlossenes Gerät. | Eigener Funktionstest des Projektverantwortlichen auf einem von GrapheneOS unterstützten Pixel-Gerät mit aktuellem GrapheneOS-Stand Dezember 2026; ausgefülltes Prüfprotokoll privat abgelegt. Erwartetes Verhalten laut [offizieller Funktionsbeschreibung](https://grapheneos.org/features#usb-c-port-and-pogo-pins-control), Abruf 2026-12-20 | VERIFIED | Ein einzelner, datierter Prüfschritt mit Soll/Ist; kein Gesamtnachweis aller Einstellungen und kein unabhängiges Audit. Gerätemodell, Build-Nummer und Kennungen bleiben bewusst privat. Die Datenverbindung zu einem PC wurde nicht geprüft. PUB-03 bleibt für die ursprünglichen Geräteläufe OPEN. |
 
 ## Statusdefinitionen
 
@@ -32,4 +33,4 @@ Davon getrennt sind QA-Ergebnisse **PASS / HOLD / FAIL** und Phasenergebnisse **
 
 ## Freigabestand
 
-**Veröffentlichung ausdrücklich autorisiert.** Die Freigabe betrifft die datensparsame Portfolio-Darstellung mit den hier ausgewiesenen Aussagegrenzen. PUB-03 und konkrete Konfigurationswerte bleiben im Einzelabgleich OPEN; der vollständige Produktabschluss bleibt OWNER_CONFIRMED. Private Originale werden nicht veröffentlicht. Freigabe und tatsächliche Online-Veröffentlichung sind getrennt zu prüfen; ein unabhängiges Audit wird nicht behauptet.
+**Veröffentlichung ausdrücklich autorisiert.** Die Freigabe betrifft die datensparsame Portfolio-Darstellung mit den hier ausgewiesenen Aussagegrenzen. PUB-03 und konkrete Konfigurationswerte bleiben im Einzelabgleich OPEN; der vollständige Produktabschluss bleibt OWNER_CONFIRMED. Private Originale werden nicht veröffentlicht. Mit PUB-16 liegt seit dem 2026-12-20 ein erster datierter Einzelprüfschritt vor. Ein unabhängiges Audit wird nicht behauptet.

@@ -14,7 +14,7 @@ const docs=[...content].filter(([f])=>f.endsWith('.md'));
 const required=['README.md','SECURITY.md','DISCLAIMER.md','docs/CASE_STUDY.md','docs/ARCHITECTURE.md','docs/THREAT_MODEL.md','docs/DECISIONS.md','docs/LIMITATIONS.md','docs/TEST_METHOD.md','docs/TIMELINE.md','docs/PROJECT_HISTORY.md','docs/ROADMAP.md','docs/QUALITY_SYSTEM.md','docs/EVIDENCE_REGISTER.md','qa/REDTEAM_REPORT.md','qa/RELEASE_CHECKLIST.md','linkedin/POST_DRAFT.md','linkedin/PROJECT_DESCRIPTION.md'];
 required.push('docs/COMPETENCIES.md','docs/WORK_SAMPLES.md','docs/AUTHORSHIP.md');
 add('structure',required.every(f=>fs.existsSync(path.join(root,f))),{missing:required.filter(f=>!fs.existsSync(path.join(root,f)))});
-add('allowlist',files.every(f=>!fs.lstatSync(f).isSymbolicLink() && (/\.(md|mmd|svg|mjs|json)$/.test(f)||['.gitignore','.gitattributes'].includes(rel(f)))),{files:files.length});
+add('allowlist',files.every(f=>!fs.lstatSync(f).isSymbolicLink() && (/\.(md|mmd|svg|mjs|json)$/.test(f)||['.gitignore','.gitattributes','.github/workflows/check.yml','LICENSE','LICENSE-CODE'].includes(rel(f)))),{files:files.length});
 const leaks=[];
 const secretRules=[['private-key',/-----BEGIN [A-Z ]*PRIVATE KEY-----/],['github-token',/\bgh[pousr]_[A-Za-z0-9]{20,}\b/],['aws-access-key',/\bAKIA[A-Z0-9]{16}\b/],['jwt',/\beyJ[A-Za-z0-9_-]{15,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b/],['assigned-secret',/\b(?:password|api[_-]?key|access[_-]?token)\s*[:=]\s*["'][^"'\s]{8,}["']/i]];
 for(const [f,s] of content) for(const [name,rule] of secretRules) if(rule.test(s)) leaks.push({file:rel(f),rule:name});
