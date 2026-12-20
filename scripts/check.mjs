@@ -65,7 +65,7 @@ const report=content.get(path.join(root,'qa/REDTEAM_REPORT.md'))||'';
 const ids=[...report.matchAll(/^\|\s*(T\d{2})\s*\|/gm)].map(m=>m[1]);
 add('redteam-count',ids.length===50&&new Set(ids).size===50&&Array.from({length:50},(_,i)=>'T'+String(i+1).padStart(2,'0')).every(id=>ids.includes(id)),{count:ids.length,unique:new Set(ids).size});
 const stale=[];
-for(const [f,s] of content){const r=rel(f);if(r.startsWith('qa/')||r==='CHANGELOG.md'||r==='scripts/check.mjs')continue;for(const line of s.split('\n'))if(/PUB-14/.test(line)&&/PLANNED/.test(line))stale.push(r);}
+for(const [f,s] of content){const r=rel(f);if(r.startsWith('qa/')||r==='CHANGELOG.md'||r==='scripts/check.mjs')continue;for(const line of s.split('\n'))if((/PUB-14/.test(line)&&/PLANNED/.test(line))||/PLANNED[:\s\/]+(ergänzende neue Prüfdesigns|ZUSÄTZLICHE ARBEITSPROBEN)/.test(line))stale.push(r);}
 add('work-sample-status',stale.length===0,{stale,scope:'Current documents must not present PUB-14 as PLANNED; historical QA reports are excluded.'});
 const git=spawnSync('git',['diff','--check'],{cwd:root,encoding:'utf8'});
 const staged=spawnSync('git',['diff','--cached','--check'],{cwd:root,encoding:'utf8'});

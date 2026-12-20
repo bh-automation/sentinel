@@ -6,7 +6,7 @@ Woran erkennt man, ob eine Sicherheitseinstellung am Smartphone so wirkt wie ged
 
 [![check](https://github.com/bh-automation/sentinel/actions/workflows/check.yml/badge.svg)](https://github.com/bh-automation/sentinel/actions/workflows/check.yml) · Texte und Grafiken [CC BY 4.0](LICENSE) · Skripte [MIT](LICENSE-CODE)
 
-> **In English:** SENTINEL is a personal engineering project on mobile security (GrapheneOS, Mullvad, Proton). It turns security requirements into work instructions, test designs and documented accept/reject decisions, the way inspection planning works in industrial maintenance. An evidence register records how well the key claims are supported. The documentation is written in German.
+> **In English:** SENTINEL is a personal engineering project on mobile security (GrapheneOS, Mullvad, Proton). It applies inspection planning from industrial maintenance to mobile security through work instructions, two test designs and a worked example of a hypothetical release decision. An evidence register records how well the key claims are supported. The documentation is written in German.
 
 ## Stand der Nachweise
 

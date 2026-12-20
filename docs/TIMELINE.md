@@ -16,6 +16,6 @@
 | 20.12.2026 | Veröffentlichungsfassung 1.0.0 mit Lizenz, automatischem Dateicheck und englischer Zusammenfassung vorbereitet. | Datum der Aufbereitung; keine nachträgliche Datierung ursprünglicher Projektarbeit. |
 | 20.12.2026 | Bestätigung des Projektverantwortlichen: beschriebene Prüfungen auf mehreren Geräten durchgeführt. | **OWNER_CONFIRMED**, PUB-17; keine Einzelprotokolle veröffentlicht. |
 | 20.12.2026 | Portfolio veröffentlicht. | Datum der Veröffentlichung. |
-| Nach Nachweisabgleich | Ergänzender Abgleich ursprünglicher Einzelbelege. | **PLANNED**, PUB-07. |
+| Zeitpunkt offen | Weitere Einzelbelege den ursprünglichen Prüfschritten zuordnen. | **PLANNED**, PUB-07. |
 
 Die Reihenfolge der ursprünglichen Implementierungs- und Prüfschritte ist bislang **OPEN**. Die Bestätigung eines erfolgreichen Ablaufs reicht nicht aus, um daraus eine detaillierte historische Timeline abzuleiten. [Nachweisregister](EVIDENCE_REGISTER.md)
