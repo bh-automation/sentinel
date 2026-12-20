@@ -15,7 +15,7 @@ SENTINEL verbindet GrapheneOS, Mullvad und Proton mit Industrial Engineering: Au
 | Projekt abgeschlossen, konfiguriert, getestet und in Betrieb | **OWNER_CONFIRMED** | Bestätigung des Projektverantwortlichen, PUB-01 |
 | USB-C-Port in der Stufe „Off“: kein Laden bei laufendem System, Laden nur ausgeschaltet | **VERIFIED** | Eigentest vom 20.12.2026 mit Soll/Ist, PUB-16 |
 | QM-System mit Prüfanweisung, Fehlerklassen A/B/C, Retest und Übergabe | **VERIFIED** als Dokumentbestand | PUB-10 |
-| Drei neue Arbeitsproben praktisch ausgeführt | **PLANNED** | PUB-14 |
+| Beschriebene Prüfungen auf mehreren Geräten durchgeführt, einschließlich der Prüfdesigns der Arbeitsproben | **OWNER_CONFIRMED** | Bestätigung vom 20.12.2026, PUB-17 |
 | Ursprüngliche Geräteläufe einzeln zugeordnet | **OPEN** | PUB-03 |
 
 Gerätemodell, Versionsstände und Kennungen bleiben bewusst privat. [Alle Nachweise](docs/EVIDENCE_REGISTER.md) · [Herkunft und KI-Anteil](docs/AUTHORSHIP.md) · [Grenzen](docs/LIMITATIONS.md)

@@ -4,7 +4,7 @@
 
 Die folgenden Ausarbeitungen zeigen drei zusammenhängende Engineering-Aufgaben: Netzwerkverhalten prüfen, Berechtigungen begründen und eine Freigabe entscheiden. Sie enthalten konkrete Prüfschritte, Annahmekriterien und Entscheidungsfälle.
 
-**Herkunft und Ausführungsstand:** Codex hat diese Beispiele für die aktuelle Portfolio-Fassung aus den Projektquellen ausgearbeitet. Die zusätzliche Ausführung ist **PLANNED** (PUB-14); es wurden keine Ist-Ergebnisse dieser neuen Fälle erhoben. Die Praxisbestätigung des Projektverantwortlichen gilt für die ursprünglichen SENTINEL-Prüfprotokolle (**OWNER_CONFIRMED**, PUB-01). [Autorschaft](AUTHORSHIP.md) · [Nachweise](EVIDENCE_REGISTER.md)
+**Herkunft und Ausführungsstand:** Codex hat diese Beispiele für die aktuelle Portfolio-Fassung aus den Projektquellen ausgearbeitet. Der Projektverantwortliche hat die Prüfdesigns der Arbeitsproben 1 und 2 nach eigener Erklärung vom 20.12.2026 praktisch durchgeführt, auf mehreren Geräten und mit dem erwarteten Ergebnis (**OWNER_CONFIRMED**, PUB-17). Die Tabellen unten zeigen weiterhin das Soll; einzelne Ist-Protokolle sind nicht veröffentlicht. Arbeitsprobe 3 ist eine Entscheidungsaufgabe. [Autorschaft](AUTHORSHIP.md) · [Nachweise](EVIDENCE_REGISTER.md)
 
 <a id="arbeitsprobe-1-vpn-und-dns-pruefen"></a>
 

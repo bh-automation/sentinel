@@ -13,7 +13,7 @@ Privates Engineering-Projekt zu mobiler Sicherheit mit GrapheneOS, Mullvad und P
 - QM-System mit Prüfanweisung, Sicht- und Funktionsprüfung, Fehlerklassen A/B/C, Retest und Übergabe
 - Drei Arbeitsproben: VPN-/DNS-Prüfdesign, Profil- und Berechtigungsmatrix, Abweichungsentscheidung mit Wiederfreigabe
 - Bedrohungsmodell, Architekturentscheidungen und ein Nachweisregister, das jede Aussage als geprüft, bestätigt, geplant oder offen kennzeichnet
-- Eigener Gerätetest mit Soll/Ist (USB-C-Port in der Stufe „Off“, 20.12.2026)
+- Eigener Gerätetest mit Soll/Ist (USB-C-Port in der Stufe „Off“, 20.12.2026); alle beschriebenen Prüfungen auf mehreren Geräten durchgeführt und von mir bestätigt
 - Automatischer Dateicheck bei jeder Änderung
 
 Die Portfolio-Aufbereitung entstand mit KI-Unterstützung (Codex, Claude); Herkunft und Grenzen sind im Repository beschrieben.

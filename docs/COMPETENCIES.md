@@ -21,4 +21,4 @@ Die vollständigen Tests, die abgeschlossene Konfiguration und die erfolgreiche 
 
 Konkrete persönliche Entscheidungen und Lernmomente werden in eigenen Worten ergänzt, sobald der Projektverantwortliche sie beschreibt. Bis dahin werden weder einzelne Erlebnisse noch berufliche Zeiträume oder erreichte Leistungssteigerungen zugeschrieben.
 
-Die Zuordnung der Fachgebiete ist eine redaktionelle Einordnung von Codex (**PARTIAL**, PUB-15), kein unabhängig festgestelltes persönliches Kompetenzniveau. Neue Arbeitsproben sind **PLANNED** für eine zusätzliche Ausführung (PUB-14). [Herkunft und Autorschaft](AUTHORSHIP.md) · [Grenzen](LIMITATIONS.md)
+Die Zuordnung der Fachgebiete ist eine redaktionelle Einordnung von Codex (**PARTIAL**, PUB-15), kein unabhängig festgestelltes persönliches Kompetenzniveau. Die Durchführung der Prüfdesigns ist vom Projektverantwortlichen bestätigt (**OWNER_CONFIRMED**, PUB-17). [Herkunft und Autorschaft](AUTHORSHIP.md) · [Grenzen](LIMITATIONS.md)
