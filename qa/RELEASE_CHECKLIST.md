@@ -1,6 +1,6 @@
 # Release-Checkliste
 
-Stand: 2026-10-15, Veröffentlichungsfassung nach RC5. **Veröffentlichung autorisiert; technischer Vollzug noch nicht verifiziert.** Die direkte Nutzerfreigabe umfasst GitHub-Repository, SENTINEL-Profilergänzung und einen LinkedIn-Beitrag. Offene Detailnachweise bleiben unverändert gekennzeichnet.
+Stand: 2026-12-20, Version 1.0.0. **Repository veröffentlicht und online geprüft; Profilergänzung und LinkedIn-Beitrag stehen noch aus.** Die direkte Nutzerfreigabe umfasst GitHub-Repository, SENTINEL-Profilergänzung und einen LinkedIn-Beitrag. Offene Detailnachweise bleiben unverändert gekennzeichnet.
 
 ## Nachweise und Datenschutz
 
@@ -22,8 +22,8 @@ Stand: 2026-10-15, Veröffentlichungsfassung nach RC5. **Veröffentlichung autor
 - [x] LinkedIn-Entwürfe mit denselben Beleggrenzen erstellt.
 - [x] Fachliche Arbeitsproben und Kompetenzzuordnung ergänzt; Herkunft und persönliche Praxisbestätigung getrennt dargestellt.
 - [ ] Alle 50 Red-Team-Prüfungen ohne offene HIGH/CRITICAL-Befunde abgeschlossen.
-- [ ] Darstellung auf GitHub sowie mobil endgültig visuell abgenommen.
-- [ ] Privaten Meldekanal festgelegt.
+- [x] Darstellung auf GitHub am Desktop gesichtet (README, Tabellen, Architekturgrafik, Lizenzanzeige). Mobile Ansicht nicht gesondert geprüft.
+- [x] Privaten Meldekanal festgelegt: private Meldefunktion von GitHub am 2026-12-20 aktiviert; keine Testmeldung versandt.
 
 Automatisierte Ergebnisse und verbleibende Werkzeuggrenzen stehen im [QA-Bericht](AUTOMATED_CHECKS.md). Die [Red-Team-Prüfung](REDTEAM_REPORT.md) dokumentiert auch verbleibende HOLDs. Ein grüner Dateicheck hebt diese nicht auf.
 
@@ -36,6 +36,6 @@ Automatisierte Ergebnisse und verbleibende Werkzeuggrenzen stehen im [QA-Bericht
 
 Vor dem Vollzug müssen technische Zugriffsberechtigungen bestehen und vorhandene Ziele auf Duplikate geprüft werden. Bei unbekanntem Ergebnis erst den bestehenden Zustand lesen, niemals blind erneut posten. Die Autorisierung ersetzt keine technische Zugriffsfreigabe.
 
-- [ ] Repository online verifiziert.
+- [x] Repository online verifiziert (2026-12-20): öffentlich, Remote-Stand gleich lokalem Stand, automatischer Dateicheck im ersten Lauf bestanden.
 - [ ] SENTINEL-Profilergänzung online verifiziert.
 - [ ] Genau ein LinkedIn-Beitrag mit verifiziertem Repository-Link veröffentlicht.
